@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2b5b">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jornada 21 Dias">
+<title>Os Últimos 21 Dias de 2026 — Consagração da Casa para 2027 | Padre Gabriel</title>
+<style>
+
+  :root {
+    --navy: #0f2b5b; --blue: #1d4e9e; --sky: #eaf1fb; --gold: #e5a91a; --gold-dark: #8e6203;
+    --cream: #fff4d2; --bg: #faf8f4; --surface: #ffffff; --ink: #14213d; --muted: #4a5b78;
+    --border: #dfe6f1; --ok-bg: #deefe6; --ok-ink: #124c32; --radius: 20px;
+    --shadow: 0 6px 22px rgba(15, 43, 91, 0.07); --font-size: 18px;
+  }
+  body[data-dawn="true"] { --bg: #eee5d5; --surface: #f7edda; --sky: #e7decb; --cream: #f5e3af; --border: #cabfae; --muted: #4e473d; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg); color: var(--ink); font-size: var(--font-size); line-height: 1.58;
+    min-height: 100dvh; -webkit-font-smoothing: antialiased; overflow-wrap: break-word;
+  }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--navy); line-height: 1.24; }
+
+  .topbar { position: sticky; top: 0; z-index: 30; background: rgba(250, 248, 244, 0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+  body[data-dawn="true"] .topbar { background: rgba(238, 229, 213, 0.96); }
+  .topbar-inner { max-width: 760px; margin: 0 auto; padding: 8px 12px; padding-top: calc(8px + env(safe-area-inset-top)); display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .brand { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; }
+  .brand img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); flex-shrink: 0; }
+  .brand-title { font-size: 15px; font-weight: 750; color: var(--navy); line-height: 1.2; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand-sub { display: block; font-size: 13px; font-weight: 500; color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+  .tools { display: flex; gap: 6px; flex-shrink: 0; }
+  .tool-btn { border: 1px solid #c4d1e6; background: var(--surface); color: var(--navy); border-radius: 12px; min-height: 44px; min-width: 44px; padding: 4px 8px; font-size: 16px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+  .tool-btn[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .tool-btn:disabled { opacity: 0.4; cursor: default; }
+  .tool-label { display: none; font-size: 14px; }
+  @media (min-width: 375px) { .tool-label { display: inline; } }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 18px 16px 28px; display: grid; gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px 18px; }
+  @media (min-width: 600px) { .card { padding: 26px 24px; } }
+  .hero-banner { background: linear-gradient(155deg, #0f2b5b 0%, #173f82 100%); color: #fff; border-radius: var(--radius); padding: 22px 18px; box-shadow: 0 12px 30px rgba(15, 43, 91, 0.2); }
+  .hero-banner h1, .hero-banner h2 { color: #fff; }
+  .hero-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .hero-row img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 3px solid var(--gold); flex-shrink: 0; }
+  .kicker-light { font-size: 0.76em; font-weight: 750; color: #ffe292; letter-spacing: 0.04em; text-transform: uppercase; }
+  .hero-desc { color: #dce7fa; font-size: 0.92em; margin-top: 4px; }
+  .progress-wrap { margin: 12px 0 16px; }
+  .progress-top { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; font-weight: 700; color: #ffe292; margin-bottom: 6px; }
+  .progress-bar { height: 10px; background: rgba(255, 255, 255, 0.18); border-radius: 999px; overflow: hidden; }
+  .progress-bar > span { display: block; height: 100%; background: var(--gold); border-radius: 999px; transition: width 0.35s ease; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 54px; padding: 12px 16px; border-radius: 15px; border: 1px solid transparent; font: inherit; font-weight: 750; cursor: pointer; text-decoration: none; text-align: center; }
+  .btn-primary { background: var(--gold); color: #162642; box-shadow: 0 3px 0 #b88208; }
+  .btn-secondary { background: var(--sky); color: var(--navy); border-color: #c5d6ee; }
+  .btn-success { background: #1a7342; color: #fff; }
+  .btn-ghost { background: transparent; color: var(--blue); min-height: 48px; font-size: 0.9em; }
+  .btn-sm { min-height: 48px; padding: 8px 14px; font-size: 0.85em; width: auto; }
+  .btn-wa { background: #25d366; color: #073b1c; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; background: var(--cream); color: #6b4700; font-size: 0.78em; font-weight: 750; padding: 4px 11px; border-radius: 999px; margin-bottom: 10px; }
+  .badge-ok { background: var(--ok-bg); color: var(--ok-ink); }
+  .muted { color: var(--muted); font-size: 0.88em; }
+
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-weight: 700; font-size: 0.9em; color: var(--navy); margin-bottom: 5px; }
+  .field input, .field textarea { width: 100%; min-height: 52px; padding: 11px 13px; border-radius: 13px; border: 1.5px solid #95a7c2; background: var(--surface); color: var(--ink); font: inherit; }
+  .field small { display: block; margin-top: 4px; font-size: 0.78em; color: var(--muted); }
+
+  .scripture { border-left: 4px solid var(--gold); background: var(--sky); padding: 14px 16px; border-radius: 0 14px 14px 0; margin: 14px 0; font-style: italic; color: var(--navy); }
+  .scripture cite { display: block; font-style: normal; font-weight: 750; font-size: 0.84em; margin-top: 6px; color: var(--blue); }
+  .section-block { margin-top: 18px; }
+  .section-block h3 { font-size: 1.06em; margin-bottom: 8px; }
+  .section-block p { white-space: pre-line; }
+  .prayer-card { background: linear-gradient(180deg, #fffdf7 0%, #fff5dc 100%); border: 2px solid #e5c063; border-radius: 18px; padding: 20px 18px; margin: 18px 0; }
+  body[data-dawn="true"] .prayer-card { background: #f3e6c6; border-color: #c5a34e; }
+  .prayer-card p { font-family: Georgia, "Times New Roman", serif; font-size: 1.02em; line-height: 1.68; color: #162136; white-space: pre-line; }
+  .prayer-kicker { font-size: 0.78em; font-weight: 800; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 8px; letter-spacing: 0.03em; }
+
+  /* Velas */
+  .candle { width: 24px; height: 40px; display: block; overflow: visible; flex-shrink: 0; }
+  .candle.lit .flame { transform-origin: 12px 14px; animation: flicker 2.6s ease-in-out infinite; }
+  .candle.lit .glow { animation: glow 2.6s ease-in-out infinite; }
+  @keyframes flicker { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06, 0.94); } }
+  @keyframes glow { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.55; } }
+  .hero-banner .candle:not(.lit) rect { fill: rgba(255, 255, 255, 0.16); stroke: rgba(255, 255, 255, 0.45); }
+  .hero-banner .candle:not(.lit) line { stroke: rgba(255, 255, 255, 0.5); }
+
+  .flame-card { display: flex; align-items: center; gap: 14px; }
+  .flame-card .candle { width: 34px; height: 56px; }
+  .flame-card.on { border-color: #ead08a; background: linear-gradient(180deg, #fffdf7 0%, #fff6df 100%); }
+  body[data-dawn="true"] .flame-card.on { background: #f3e6c6; }
+  .flame-title { font-size: 0.78em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--gold-dark); }
+  .flame-num { font-family: Georgia, serif; font-size: 1.3em; font-weight: 700; color: var(--navy); line-height: 1.2; }
+  .flame-sub { font-size: 0.88em; color: var(--muted); line-height: 1.4; }
+
+  .seals { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .seal { border: 1.5px dashed #c9d3e3; border-radius: 16px; padding: 14px 8px; text-align: center; background: var(--bg); min-width: 0; }
+  .seal-ico { width: 56px; height: 56px; margin: 0 auto 8px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; background: #e9edf3; filter: grayscale(1); opacity: 0.7; }
+  .seal.on { border-style: solid; border-color: #ead08a; background: linear-gradient(180deg, #fffdf7 0%, #fff6df 100%); }
+  body[data-dawn="true"] .seal.on { background: #f3e6c6; }
+  .seal.on .seal-ico { filter: none; opacity: 1; background: radial-gradient(circle, #fff4d2 0%, #f5d27a 100%); box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--gold); }
+  .seal-name { font-weight: 800; color: var(--navy); font-size: 0.9em; line-height: 1.25; overflow-wrap: anywhere; }
+  .seal-desc { font-size: 0.76em; color: var(--muted); margin-top: 2px; line-height: 1.3; }
+  .seal.wide { grid-column: 1 / -1; }
+
+  .ritual { margin-top: 10px; padding: 18px 16px; border-radius: 18px; background: var(--sky); text-align: center; }
+  .ritual.done { background: linear-gradient(180deg, #fffdf7 0%, #fff3d6 100%); border: 2px solid #ead08a; }
+  body[data-dawn="true"] .ritual.done { background: #f3e6c6; }
+  .ritual-candle { display: flex; justify-content: center; margin-bottom: 8px; }
+  .candle.big { width: 54px; height: 90px; }
+  .ritual .lead { color: var(--navy); font-size: 0.92em; margin-bottom: 12px; }
+  .ritual-kicker { font-weight: 800; color: var(--gold-dark); font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
+  .priest-msg { display: flex; gap: 12px; align-items: center; text-align: left; background: rgba(255, 255, 255, 0.75); border-radius: 14px; padding: 12px; margin-bottom: 12px; }
+  .priest-msg img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); flex-shrink: 0; }
+  .priest-msg p { font-family: Georgia, serif; font-style: italic; color: var(--navy); font-size: 0.95em; line-height: 1.45; min-width: 0; }
+  .priest-msg p span { display: block; font-style: normal; font-size: 0.8em; color: var(--muted); margin-top: 4px; }
+  .new-seal { display: flex; gap: 10px; align-items: center; justify-content: center; background: var(--surface); border: 1.5px solid var(--gold); border-radius: 14px; padding: 10px 12px; margin-bottom: 12px; font-weight: 700; color: var(--navy); font-size: 0.9em; text-align: left; }
+  .new-seal-ico { font-size: 1.5em; flex-shrink: 0; }
+  .celebrate { animation: celebrateGlow 1.6s ease-out; }
+  .celebrate .ritual-candle .candle { animation: lightUp 0.9s ease-out; }
+  @keyframes celebrateGlow { 0% { box-shadow: 0 0 0 0 rgba(229, 169, 26, 0.55); } 100% { box-shadow: 0 0 0 18px rgba(229, 169, 26, 0); } }
+  @keyframes lightUp { from { transform: scale(0.85); filter: brightness(0.6); } to { transform: none; filter: none; } }
+  @media (prefers-reduced-motion: reduce) { .candle.lit .flame, .candle.lit .glow, .celebrate, .celebrate .ritual-candle .candle { animation: none; } }
+
+  .bottom-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--surface); border-top: 1px solid var(--border); padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); }
+  .bottom-nav-inner { max-width: 760px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+  .nav-btn { border: none; background: transparent; color: var(--muted); border-radius: 12px; padding: 6px 2px; min-height: 58px; font-size: 14px; font-weight: 700; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer; white-space: nowrap; }
+  .nav-btn .ico { font-size: 22px; line-height: 1; }
+  .nav-btn.active { background: var(--sky); color: var(--navy); }
+  .row-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .row-actions > .btn { flex: 1 1 180px; }
+  .hidden { display: none !important; }
+
+  body { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+  .week-strip { display: grid; gap: 8px; margin: 4px 0 2px; }
+  .week-row { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 6px; }
+  .week-row b { white-space: nowrap; font-size: 12px; font-weight: 800; color: #ffe292; letter-spacing: 0.03em; text-transform: uppercase; line-height: 1.15; }
+  .week-candles { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; justify-items: center; }
+  .week-candles .candle { width: 20px; height: 33px; }
+  .cal-hint { margin-top: 10px; font-size: 14px; color: #dce7fa; background: rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 8px 12px; line-height: 1.35; }
+
+  .week-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 18px 0 8px; padding-bottom: 6px; border-bottom: 2px solid var(--cream); }
+  .week-head:first-of-type { margin-top: 4px; }
+  .week-head h3 { font-size: 1.04em; }
+  .week-head span { font-size: 0.78em; font-weight: 800; color: var(--gold-dark); white-space: nowrap; }
+  .week-desc { font-size: 0.84em; color: var(--muted); margin-bottom: 8px; }
+  .trail { display: grid; }
+  .trail-item { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 10px 12px; min-height: 76px; border: 1.5px solid transparent; border-radius: 16px; background: transparent; font: inherit; color: var(--ink); cursor: pointer; }
+  .trail-item + .trail-item { margin-top: 6px; }
+  .trail-item::before { content: ""; position: absolute; left: 28px; top: -9px; height: 16px; width: 4px; background: var(--border); border-radius: 2px; }
+  .trail-item:first-child::before { display: none; }
+  .trail-item.done::before { background: var(--gold); }
+  .trail-item .candle { width: 36px; height: 60px; }
+  .trail-item.current { border-color: var(--gold); background: #fffaf0; box-shadow: 0 4px 14px rgba(229, 169, 26, 0.18); }
+  body[data-dawn="true"] .trail-item.current { background: #f5e9cb; }
+  .trail-text { min-width: 0; flex: 1; }
+  .trail-title { font-weight: 750; display: block; line-height: 1.25; font-size: 0.94em; }
+  .trail-sub { font-size: 0.8em; color: var(--muted); display: block; margin-top: 2px; }
+  .trail-chip { flex-shrink: 0; font-size: 13px; font-weight: 800; padding: 4px 9px; border-radius: 999px; background: var(--sky); color: var(--navy); white-space: nowrap; text-align: center; line-height: 1.2; }
+  .trail-item.current .trail-chip { background: var(--gold); color: #162642; }
+  .trail-item.done .trail-chip { background: var(--ok-bg); color: var(--ok-ink); }
+
+  .beads-box { background: var(--sky); border-radius: 16px; padding: 16px; text-align: center; margin: 16px 0; }
+  .beads-row { display: flex; justify-content: center; gap: 14px; margin: 12px 0; }
+  .bead { width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--blue); background: var(--surface); color: var(--navy); font-weight: 800; font-size: 1em; cursor: pointer; }
+  .bead.lit { background: var(--gold); border-color: var(--gold-dark); color: #162642; }
+
+  /* Certificado */
+  .cert {
+    position: relative; text-align: center; color: var(--navy);
+    background: radial-gradient(circle at 50% 0%, #fffaf0 0%, #fff3d6 70%, #fbe6b5 100%);
+    border: 3px double #c99a1e; border-radius: 22px; padding: 26px 18px 22px;
+    box-shadow: inset 0 0 0 6px #fffdf7, inset 0 0 0 8px #ead08a, 0 10px 28px rgba(15, 43, 91, 0.12);
+  }
+  .cert-cross { font-size: 26px; color: var(--gold-dark); line-height: 1; }
+  .cert-kicker { font-size: 0.74em; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-dark); margin-top: 8px; }
+  .cert-title { font-family: Georgia, serif; font-size: 1.32em; font-weight: 700; margin-top: 4px; line-height: 1.2; }
+  .cert-year { font-family: Georgia, serif; font-size: 2.6em; font-weight: 700; color: #b7860b; line-height: 1.05; margin: 4px 0 10px; }
+  .cert-text { font-family: Georgia, serif; font-size: 1em; line-height: 1.6; color: #1a2438; }
+  .cert-text strong { color: var(--navy); }
+  .cert-list { list-style: none; margin: 12px auto 4px; display: grid; gap: 8px; text-align: left; max-width: 440px; }
+  .cert-list li { display: flex; gap: 10px; align-items: flex-start; background: rgba(255, 255, 255, 0.7); border-radius: 12px; padding: 8px 12px; font-size: 0.92em; }
+  .cert-list b { color: var(--gold-dark); flex-shrink: 0; }
+  .cert-seal { width: 96px; height: 96px; margin: 16px auto 8px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.15; }
+  .cert-seal .s-ico { font-size: 30px; line-height: 1; margin-bottom: 2px; }
+  .cert-seal.gold { background: radial-gradient(circle, #ffe9a8 0%, #e5a91a 75%, #b7860b 100%); color: #3b2a00; box-shadow: 0 0 0 4px #fff, 0 0 0 6px #c99a1e, 0 6px 16px rgba(183, 134, 11, 0.35); }
+  .cert-seal.pending { background: #eef1f6; color: #6b7a93; border: 2px dashed #b6c2d6; }
+  .cert-status { font-size: 0.86em; font-weight: 700; color: var(--gold-dark); }
+  .cert-sign { margin-top: 14px; font-family: Georgia, serif; font-style: italic; font-size: 0.95em; }
+  .cert-sign small { display: block; font-style: normal; font-family: inherit; font-size: 0.78em; color: var(--muted); margin-top: 2px; }
+  @media print {
+    body { padding: 0 !important; background: #fff !important; }
+    .topbar, .bottom-nav, .no-print { display: none !important; }
+    .wrap { display: block; padding: 0; }
+    .cert { box-shadow: none; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img id="topAvatar" alt="Padre Gabriel">
+        <div class="brand-title">Jornada dos 21 Dias<span class="brand-sub">Consagração da Casa 2027</span></div>
+      </div>
+      <div class="tools">
+        <button type="button" class="tool-btn" id="btnFontDown" aria-label="Diminuir letra">A−</button>
+        <button type="button" class="tool-btn" id="btnFontUp" aria-label="Aumentar letra">A+</button>
+        <button type="button" class="tool-btn" id="btnDawn" aria-pressed="false" aria-label="Modo Madrugada (tela suave)" title="Modo Madrugada">🌙<span class="tool-label"> Noite</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="appRoot"></main>
+  <nav class="bottom-nav" aria-label="Navegação principal">
+    <div class="bottom-nav-inner">
+      <button type="button" class="nav-btn" data-route="inicio"><span class="ico">🏠</span>Início</button>
+      <button type="button" class="nav-btn" data-route="selos"><span class="ico">🏅</span>Selos</button>
+      <button type="button" class="nav-btn" data-route="certificado"><span class="ico">📜</span>Certificado</button>
+      <button type="button" class="nav-btn" data-route="nomes"><span class="ico">✨</span>Meus Nomes</button>
+    </div>
+  </nav>
+<script>
+
+const PADRE_PHOTO = "data:image/jpeg;base64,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";
+["icon", "apple-touch-icon"].forEach((rel) => { const l = document.createElement("link"); l.rel = rel; l.href = PADRE_PHOTO; document.head.appendChild(l); });
+
+// Perfil compartilhado entre o App de 21 Dias e As 12 Bênçãos (mesmo domínio)
+const PROFILE_KEY = "jornada21_perfil";
+const PREFS_KEY = "jornada21_prefs";
+const DEFAULT_INTENCOES = ["a paz e a união da nossa casa", "o trabalho e o sustento da nossa família", "a fé firme de todos nós"];
+
+function loadJSON(key, fallback) {
+  try { const v = JSON.parse(localStorage.getItem(key)); return v && typeof v === "object" ? { ...fallback, ...v } : fallback; } catch (_) { return fallback; }
+}
+function saveJSON(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (_) {} }
+
+let profile = loadJSON(PROFILE_KEY, { nome: "", familia: "", intencoes: ["", "", ""] });
+if (!Array.isArray(profile.intencoes)) profile.intencoes = ["", "", ""];
+let prefs = loadJSON(PREFS_KEY, { fontSize: 18, dawn: false });
+
+function saveProfile() { saveJSON(PROFILE_KEY, profile); }
+function hasProfile() { return Boolean((profile.nome || "").trim()); }
+
+function escapeHtml(str) {
+  return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function joinPt(list) { if (list.length <= 1) return list[0] || ""; return list.slice(0, -1).join(", ") + " e " + list[list.length - 1]; }
+function intencao(i) { const v = (profile.intencoes[i] || "").trim(); return v || DEFAULT_INTENCOES[i]; }
+function personalize(text) {
+  const nome = (profile.nome || "").trim() || "filha querida";
+  const familia = (profile.familia || "").trim() || "toda a minha família";
+  return String(text)
+    .replace(/\{nome\}/g, nome)
+    .replace(/\{familia\}/g, familia)
+    .replace(/\{i1\}/g, intencao(0))
+    .replace(/\{i2\}/g, intencao(1))
+    .replace(/\{i3\}/g, intencao(2))
+    .replace(/\{intencoes\}/g, joinPt([0, 1, 2].map((i) => "“" + intencao(i) + "”")));
+}
+
+function applyPrefs() {
+  prefs.fontSize = Math.max(16, Math.min(26, prefs.fontSize || 18));
+  document.documentElement.style.setProperty("--font-size", prefs.fontSize + "px");
+  document.body.setAttribute("data-dawn", prefs.dawn ? "true" : "false");
+  document.getElementById("btnDawn").setAttribute("aria-pressed", prefs.dawn ? "true" : "false");
+  document.getElementById("btnFontDown").disabled = prefs.fontSize <= 16;
+  document.getElementById("btnFontUp").disabled = prefs.fontSize >= 26;
+  saveJSON(PREFS_KEY, prefs);
+}
+function bindTools() {
+  document.getElementById("topAvatar").src = PADRE_PHOTO;
+  document.getElementById("btnFontUp").addEventListener("click", () => { prefs.fontSize += 2; applyPrefs(); });
+  document.getElementById("btnFontDown").addEventListener("click", () => { prefs.fontSize -= 2; applyPrefs(); });
+  document.getElementById("btnDawn").addEventListener("click", () => { prefs.dawn = !prefs.dawn; applyPrefs(); });
+  applyPrefs();
+}
+
+function todayKey(d) {
+  d = d || new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function brDate(key) { const p = String(key || "").split("-"); return p.length === 3 ? `${p[2]}/${p[1]}/${p[0]}` : ""; }
+
+function candleSVG(lit, cls) {
+  return `<svg class="candle ${lit ? "lit" : ""} ${cls || ""}" viewBox="0 0 24 40" aria-hidden="true">${
+    lit ? '<circle class="glow" cx="12" cy="9" r="9" fill="#ffd970" opacity=".35"/><g class="flame"><path d="M12 1.5C15.5 6.5 16.5 10 12 14.2 7.5 10 8.5 6.5 12 1.5Z" fill="#f2a516"/><path d="M12 6.5c1.6 2.6 1.6 4.3 0 6.3-1.6-2-1.6-3.7 0-6.3Z" fill="#fff3c4"/></g>' : ""
+  }<line x1="12" y1="13.5" x2="12" y2="17" stroke="#4a3a1a" stroke-width="1.6" stroke-linecap="round"/><rect x="6" y="17" width="12" height="21" rx="2.5" fill="${lit ? "#fffaf0" : "#e6ebf3"}" stroke="${lit ? "#e5a91a" : "#b6c2d6"}" stroke-width="1.5"/></svg>`;
+}
+
+// Link do WhatsApp só com texto de fé: nunca leva o endereço do app
+function waLink(text) { return "https://wa.me/?text=" + encodeURIComponent(text); }
+
+
+const APP_CONFIG = {
+  supportEmail: "ogrupolod@gmail.com",
+  startDate: "2026-12-11" // Dia 1 da jornada no calendário (Dia 21 = 31/12)
+};
+const APP_KEY = "jornada21_app_v1";
+
+const WEEKS = [
+  { n: 1, name: "Limpeza de 2026", range: "11/12 a 17/12", desc: "Entregar a Deus os pesos, as dívidas, as mágoas e o cansaço do ano." },
+  { n: 2, name: "Cura da Família e Noite de Natal", range: "18/12 a 24/12", desc: "Restauração do lar, proteção dos filhos e netos e a Oração da Noite de Natal." },
+  { n: 3, name: "Consagração da Casa para 2027", range: "25/12 a 31/12", desc: "Provisão, paz e renovação, até a Consagração Solene da Casa na Virada." }
+];
+
+// 21 dias: título, versículo, palavra do Padre Gabriel, oração personalizada e incentivo
+const DAYS = [
+  { day: 1, week: 1, date: "11/12", title: "Entregar o Ano nas Mãos de Deus", subtitle: "Começar a jornada sem carregar tudo sozinha",
+    verse: "“Vinde a mim, todos vós que estais cansados e sobrecarregados, e eu vos darei descanso.”", ref: "Mateus 11,28",
+    reflection: "Que alegria começar estes 21 dias com você, {nome}. Antes de pedir qualquer coisa para 2027, vamos fazer o mais simples e o mais difícil: tirar das costas o que o ano colocou nelas. Hoje você não precisa resolver nada. Só entregar.",
+    prayer: "Senhor Jesus, neste primeiro dia dos últimos 21 dias de 2026, eu, {nome}, venho diante de Vós com tudo o que carreguei neste ano: as alegrias, as perdas, as preocupações e o cansaço.\n\nRecebei o meu ano inteiro em Vossas mãos. O que deu certo, eu Vos agradeço. O que doeu, eu Vos entrego. O que ainda não entendo, eu deixo aos Vossos cuidados.\n\nAbençoai {familia} e preparai a nossa casa para receber o que vem de Vós. Nossa Senhora, caminhai comigo nestes 21 dias. Amém.",
+    enc: "{nome}, o primeiro passo foi dado. Você não está mais carregando 2026 sozinha." },
+  { day: 2, week: 1, date: "12/12", title: "Soltar o Peso das Mágoas", subtitle: "Perdoar para o coração respirar de novo",
+    verse: "“Sede bondosos e compassivos uns com os outros, perdoando-vos mutuamente, como Deus vos perdoou em Cristo.”", ref: "Efésios 4,32",
+    reflection: "Toda mágoa guardada é uma conta que a gente continua pagando sozinha. Perdoar não é dizer que não doeu nem fingir que não aconteceu. É decidir não deixar aquela dor governar o próximo ano da sua vida.",
+    prayer: "Senhor, Vós conheceis as palavras que me feriram em 2026 e as feridas que eu mesma causei. Hoje eu, {nome}, coloco diante de Vós cada nome que ainda pesa no meu peito.\n\nDai-me a graça de perdoar como Vós me perdoais. Arrancai a raiz da amargura antes que ela entre comigo em 2027. Onde houver ressentimento dentro de {familia}, derramai mansidão e recomeço.\n\nEu escolho perdoar, mesmo que o sentimento ainda demore a acompanhar a decisão. Amém.",
+    enc: "Perdoar é um passo de coragem. Hoje você deixou o coração mais leve." },
+  { day: 3, week: 1, date: "13/12", title: "Paz para as Contas e as Dívidas", subtitle: "Entregar a vida financeira à Providência",
+    verse: "“O meu Deus proverá magnificamente todas as vossas necessidades, segundo a sua riqueza, em Cristo Jesus.”", ref: "Filipenses 4,19",
+    reflection: "Contas atrasadas e dinheiro curto tiram o sono e a paz de muita família no fim do ano. Deus não ignora a sua mesa nem o seu boleto. Hoje vamos pedir duas coisas: sabedoria para as decisões e paz para não decidir no desespero.",
+    prayer: "Pai de bondade, Vós vedes cada conta, cada dívida e cada aperto que a minha casa passou em 2026. Eu, {nome}, não Vos escondo nada: apresento a Vós a nossa vida financeira do jeito que ela está.\n\nDai-me sabedoria para organizar o que tenho, coragem para conversar sobre o que devo e honestidade em cada passo. Abençoai o trabalho das mãos de {familia} e abri caminhos justos de sustento.\n\nQue não falte o pão na nossa mesa e que nunca falte a confiança no Vosso cuidado. Amém.",
+    enc: "Você entregou as contas da casa nas mãos de Deus. Descanse nisso hoje." },
+  { day: 4, week: 1, date: "14/12", title: "Descanso para o Cansaço do Ano", subtitle: "Deixar Deus restaurar as forças",
+    verse: "“O Senhor é meu pastor, nada me falta. Em verdes pastagens me faz repousar.”", ref: "Salmo 23,1-2",
+    reflection: "Tem um cansaço que o sono não resolve: é o cansaço de quem segurou a casa de pé o ano inteiro. Hoje o convite é parar um instante e deixar o Bom Pastor cuidar de quem sempre cuida de todo mundo.",
+    prayer: "Bom Pastor, eu, {nome}, chego a este dia cansada de muitas lutas. Vós sabeis quantas vezes segurei as lágrimas para ninguém ver e continuei de pé por amor aos meus.\n\nFazei-me repousar em Vós. Restaurai as minhas forças, acalmai os meus pensamentos e devolvei a alegria simples de viver cada dia. Cuidai também do cansaço de {familia}.\n\nQue eu entre em 2027 com o corpo descansado e a alma em paz, confiando que nada me falta quando Vós me conduzis. Amém.",
+    enc: "Quem cuida de todos também merece ser cuidada. Hoje Deus cuidou de você." },
+  { day: 5, week: 1, date: "15/12", title: "Perdoar a Mim Mesma", subtitle: "Largar as culpas que Deus já perdoou",
+    verse: "“Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar e nos purificar de toda iniquidade.”", ref: "1 João 1,9",
+    reflection: "Às vezes a mágoa mais pesada é a que temos com nós mesmas: o que poderia ter sido diferente, a palavra que saiu na hora errada. Deus não quer que você entre no novo ano se castigando por algo que Ele já está pronto para curar.",
+    prayer: "Senhor da misericórdia, eu, {nome}, reconheço diante de Vós as minhas falhas deste ano: as impaciências, as omissões, as palavras duras e as vezes em que me afastei de Vós.\n\nPeço o Vosso perdão e peço também a graça de me perdoar. Tirai de mim a culpa que paralisa e deixai só o arrependimento que transforma.\n\nQue eu olhe para mim com os Vossos olhos e comece 2027 como filha amada, e não como alguém que carrega condenação. Amém.",
+    enc: "Deus já olhou para você com misericórdia. Agora é a sua vez de fazer o mesmo." },
+  { day: 6, week: 1, date: "16/12", title: "Silenciar o Medo do Futuro", subtitle: "Confiar o ano que vem a quem já está nele",
+    verse: "“Não temas, porque eu estou contigo; não te assustes, porque eu sou o teu Deus.”", ref: "Isaías 41,10",
+    reflection: "O medo gosta de falar do futuro como se ele já tivesse acontecido. Mas 2027 ainda está em branco, e Deus já está lá. Hoje vamos trocar a pergunta “e se der errado?” por “Senhor, caminha comigo”.",
+    prayer: "Deus fiel, Vós conheceis os medos que eu, {nome}, guardo em silêncio: medo pela saúde dos meus, pelo dinheiro, pelo futuro dos filhos e netos.\n\nHoje eu entrego cada um desses medos a Vós. Fortalecei a minha fé, sustentai-me com a Vossa mão e lembrai-me de que não estou sozinha. Colocai a Vossa paz sobre {familia}.\n\nQue o próximo ano me encontre confiando, e não temendo. Amém.",
+    enc: "O medo falou alto, mas hoje você escolheu ouvir a voz de Deus." },
+  { day: 7, week: 1, date: "17/12", title: "Fechar as Portas de 2026 com Gratidão", subtitle: "Encerrar a semana da limpeza agradecendo",
+    verse: "“Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus a vosso respeito.”", ref: "1 Tessalonicenses 5,18",
+    reflection: "Uma semana entregando pesos. Agora, antes de cuidar da família, vamos agradecer. Mesmo num ano difícil existem livramentos que a gente nem percebeu. A gratidão é a porta que fecha bem um ciclo.",
+    prayer: "Senhor, ao terminar esta semana de limpeza, eu, {nome}, quero Vos agradecer pelo ano de 2026: pela vida, pelo pão de cada dia, pelas pessoas que colocastes no meu caminho e pelos livramentos que eu nem vi.\n\nObrigada também pelo que não aconteceu do jeito que eu queria, porque Vós sabeis o que é melhor. Fecho as portas deste ano com o coração agradecido e entrego a Vós o que ficou para trás.\n\nAbençoai {familia} e preparai-nos para a semana da família. Amém.",
+    enc: "Uma semana inteira de entrega! Sua casa começou a ficar mais leve." },
+
+  { day: 8, week: 2, date: "18/12", title: "A Família Diante de Deus", subtitle: "Colocar cada nome sob a bênção do Senhor",
+    verse: "“Eu e a minha casa serviremos ao Senhor.”", ref: "Josué 24,15",
+    reflection: "Começamos a semana da família. Hoje vamos fazer como Josué: tomar uma decisão pela nossa casa. Não importa como a sua família está agora, se unida ou dividida. Você pode decidir que ela pertence a Deus.",
+    prayer: "Senhor, hoje eu, {nome}, apresento diante de Vós cada pessoa da minha família: {familia}. Vós conheceis o coração de cada um, as alegrias e as lutas que ninguém conta.\n\nEu decido, em nome da minha casa: nós vamos servir ao Senhor. Onde houver afastamento da fé, reacendei a chama. Onde houver cansaço, dai força. Onde houver distância, aproximai.\n\nCobri a minha família com a Vossa bênção nesta semana até o Natal. Amém.",
+    enc: "Você colocou cada nome da sua família diante de Deus. Isso é amor de verdade." },
+  { day: 9, week: 2, date: "19/12", title: "Reconciliação no Lar", subtitle: "Pedir paz onde houve briga e silêncio",
+    verse: "“Se for possível, quanto depender de vós, vivei em paz com todos.”", ref: "Romanos 12,18",
+    reflection: "Quase toda família tem uma conversa que ficou para depois, um silêncio que ninguém quebra. Hoje não precisamos resolver tudo. Basta fazer a parte que depende de nós: rezar, abrir a porta e deixar Deus preparar o encontro.",
+    prayer: "Príncipe da Paz, Vós sabeis onde existe briga, frieza ou silêncio dentro da minha família. Eu, {nome}, Vos peço: entrai onde as nossas palavras não conseguiram entrar.\n\nAmolecei os corações endurecidos, inclusive o meu. Dai-me a palavra certa na hora certa e a humildade de dar o primeiro passo quando for preciso. Que {familia} se sente junta à mesa com mais paz neste fim de ano.\n\nFazei de mim instrumento da Vossa paz dentro de casa. Amém.",
+    enc: "A paz começa em quem reza por ela. Hoje começou em você." },
+  { day: 10, week: 2, date: "20/12", title: "Proteção dos Filhos e Netos", subtitle: "Guardar quem a gente ama onde não alcançamos",
+    verse: "“O Senhor guardará a tua saída e a tua entrada, desde agora e para sempre.”", ref: "Salmo 121,8",
+    reflection: "Quem é mãe e avó sabe: o coração vai junto com os filhos para onde eles vão. Quando o nosso braço não alcança, a oração alcança. Hoje vamos colocar os pequenos e os grandes debaixo da proteção de Deus.",
+    prayer: "Senhor, Pai de todos, eu, {nome}, coloco em Vossas mãos os meus filhos, os meus netos e cada criança e jovem da minha família.\n\nGuardai a saída e a entrada de cada um. Livrai-os de más companhias, de caminhos perigosos e de decisões que roubem a paz. Mantende acesa a fé em seus corações e colocai pessoas boas ao redor deles.\n\nOnde eles estiverem hoje, que o Vosso anjo da guarda caminhe ao lado. Amém.",
+    enc: "Seus filhos e netos foram entregues hoje a quem nunca dorme. Pode descansar." },
+  { day: 11, week: 2, date: "21/12", title: "Pelos que Estão Longe", subtitle: "Trazer para perto, em oração, quem partiu ou se afastou",
+    verse: "“Quando ainda estava longe, seu pai o avistou e, movido de compaixão, correu ao seu encontro.”", ref: "Lucas 15,20",
+    reflection: "No fim do ano a saudade aperta: de quem mora longe, de quem se afastou da família e de quem já partiu para junto de Deus. Hoje a oração vai buscar cada um deles, como o pai da parábola que corria ao encontro do filho.",
+    prayer: "Pai de misericórdia, hoje eu, {nome}, lembro diante de Vós de quem está longe: os que moram distante, os que se afastaram da família ou da fé, e os que já partiram desta vida.\n\nAos que estão longe, dai o desejo de voltar e a coragem de dar o primeiro passo. Aos que se afastaram, tocai o coração com o Vosso amor. Aos que partiram, concedei o descanso eterno e consolai a nossa saudade.\n\nQue neste Natal ninguém da nossa família se sinta esquecido. Amém.",
+    enc: "A saudade virou oração. Ninguém que você ama está fora do alcance de Deus." },
+  { day: 12, week: 2, date: "22/12", title: "Cuidado e Força para os Nossos", subtitle: "Rezar por quem está cansado, doente ou abatido",
+    verse: "“Caríssimo, desejo que tudo te corra bem e que tenhas saúde, assim como vai bem a tua alma.”", ref: "3 João 1,2",
+    reflection: "Toda família tem alguém precisando de cuidado: um corpo cansado, um tratamento, um coração abatido. A oração não substitui o médico, mas sustenta quem cuida e quem é cuidado. Hoje vamos pedir força e consolo para os nossos.",
+    prayer: "Senhor Jesus, que passastes fazendo o bem, eu, {nome}, apresento a Vós quem da minha família está doente, cansado ou abatido.\n\nDai força ao corpo e paz ao coração de cada um. Iluminai os médicos e todos os que cuidam deles. Sustentai quem acompanha e não deixeis que o desânimo tome conta da nossa casa.\n\nCuidai de {familia} com o Vosso carinho e dai-nos esperança para atravessar cada dia. Amém.",
+    enc: "Você levou a Deus quem mais precisa de cuidado. Esse é um gesto de amor enorme." },
+  { day: 13, week: 2, date: "23/12", title: "A Mesa da Família", subtitle: "Preparar o coração para a ceia de Natal",
+    verse: "“Teus filhos, como rebentos de oliveira, ao redor da tua mesa.”", ref: "Salmo 128,3",
+    reflection: "A mesa da ceia diz muito sobre uma família. Às vezes falta gente, às vezes sobra tensão. Hoje vamos abençoar a mesa antes mesmo de ela ser posta, pedindo que ela seja lugar de encontro e não de discussão.",
+    prayer: "Senhor, abençoai a mesa da minha casa neste Natal. Que ela seja simples ou farta, mas sempre cheia da Vossa presença.\n\nEu, {nome}, Vos peço: que na nossa ceia exista mais escuta do que cobrança, mais abraço do que crítica, mais gratidão do que reclamação. Abençoai as mãos que vão preparar a comida e cada pessoa de {familia} que vai se sentar conosco.\n\nE lembrai-nos de quem não tem mesa nem família neste Natal. Amém.",
+    enc: "Sua mesa de Natal já foi abençoada antes de ser posta." },
+  { day: 14, week: 2, date: "24/12", title: "Oração da Noite de Natal", subtitle: "Receber Jesus no centro da casa",
+    verse: "“Eis que vos anuncio uma grande alegria, que será para todo o povo: hoje vos nasceu um Salvador, que é o Cristo Senhor.”", ref: "Lucas 2,10-11",
+    reflection: "Esta é a noite mais bonita do ano. Se possível, reze esta oração com a família perto da ceia ou do presépio. Se estiver sozinha, saiba que Jesus nasceu justamente para quem precisa de companhia.",
+    prayer: "Menino Jesus, nesta Noite Santa, eu, {nome}, abro as portas da minha casa e do meu coração para Vos receber.\n\nAssim como Maria e José Vos acolheram na simplicidade da gruta de Belém, acolhemos Vós na nossa casa, do jeito que ela está. Nascei no meio de {familia}. Trazei a Vossa paz para cada quarto, para a cozinha e para a sala onde estivermos reunidos.\n\nQue a luz desta noite ilumine o ano que vem. Glória a Deus nas alturas e paz na terra aos homens por Ele amados. Amém.",
+    enc: "Feliz Natal, {nome}! Jesus nasceu também na sua casa esta noite." },
+
+  { day: 15, week: 3, date: "25/12", title: "O Menino Jesus no Centro da Casa", subtitle: "Começar a consagração pelo Natal",
+    verse: "“Porque um menino nos nasceu, um filho nos foi dado; ele recebeu o nome de Príncipe da Paz.”", ref: "Isaías 9,5",
+    reflection: "Começa a última semana: a abertura da casa para 2027. E começamos no dia de Natal, porque toda consagração de verdade coloca Jesus no centro. Antes de pedir pelo ano novo, vamos colocar o Menino Jesus no lugar mais importante da casa.",
+    prayer: "Jesus, Príncipe da Paz, neste dia de Natal eu, {nome}, Vos convido a ser o centro da minha casa em 2027.\n\nQue as nossas decisões passem por Vós, que as nossas conversas tenham a Vossa mansidão e que as nossas portas estejam sempre abertas para o bem. Reinai sobre {familia} e sobre tudo o que temos.\n\nNesta última semana do ano, preparai a minha casa para ser consagrada a Vós na Virada. Amém.",
+    enc: "Jesus no centro da casa: o ano novo já começou do jeito certo." },
+  { day: 16, week: 3, date: "26/12", title: "Portas Abertas para o Sustento", subtitle: "Pedir trabalho digno e provisão para 2027",
+    verse: "“Buscai em primeiro lugar o Reino de Deus e a sua justiça, e todas estas coisas vos serão dadas por acréscimo.”", ref: "Mateus 6,33",
+    reflection: "Pedir pelo sustento não é falta de fé, é confiança de filha. Hoje apresentamos a Deus o trabalho, as oportunidades e a provisão de 2027, com o coração no lugar certo: primeiro o Reino, depois o resto.",
+    prayer: "Pai provedor, eu, {nome}, entrego a Vós o trabalho e o sustento da minha família no ano de 2027, especialmente esta intenção: {i2}.\n\nAbri portas de trabalho digno, dai saúde para trabalhar e sabedoria para administrar. Fechai as portas que nos levariam a dívidas e a caminhos errados. Que {familia} tenha o necessário e ainda possa partilhar com quem precisa.\n\nEm primeiro lugar, o Vosso Reino. Confio que o restante virá por acréscimo. Amém.",
+    enc: "O sustento de 2027 foi colocado nas mãos do Pai. Confie no tempo d'Ele." },
+  { day: 17, week: 3, date: "27/12", title: "Paz que Permanece", subtitle: "Pedir uma paz que não dependa das circunstâncias",
+    verse: "“Deixo-vos a paz, a minha paz vos dou. Não vo-la dou como o mundo a dá.”", ref: "João 14,27",
+    reflection: "A paz do mundo depende de tudo dar certo. A paz de Jesus continua mesmo quando as coisas balançam. Hoje vamos pedir essa paz para morar na nossa casa em 2027, e não só nos dias bons.",
+    prayer: "Senhor Jesus, eu, {nome}, Vos peço a paz que só Vós podeis dar. Que ela entre na minha casa e fique, também nos dias difíceis de 2027.\n\nAcalmai a minha mente quando as notícias assustarem, o meu coração quando os problemas aparecerem e a minha boca quando a vontade for de discutir. Fazei de {familia} uma família pacificadora.\n\nQue quem entrar na nossa casa sinta a Vossa paz. Amém.",
+    enc: "A paz de Jesus não é emprestada: hoje ela ganhou endereço na sua casa." },
+  { day: 18, week: 3, date: "28/12", title: "Fé Firme para o Novo Ano", subtitle: "Firmar a confiança antes da Virada",
+    verse: "“A fé é o fundamento daquilo que se espera e a prova das realidades que não se veem.”", ref: "Hebreus 11,1",
+    reflection: "Faltam poucos dias para o ano virar. A fé não é ter todas as respostas, é dar o próximo passo segurando na mão de Deus. Hoje vamos pedir uma fé firme para não desanimar no meio do caminho de 2027.",
+    prayer: "Senhor, aumentai a minha fé. Eu, {nome}, quero entrar em 2027 confiando em Vós mesmo quando eu não entender os Vossos caminhos.\n\nQuando a oração parecer sem resposta, sustentai a minha esperança. Quando o cansaço chegar, renovai a minha força. Fortalecei a fé de {familia}, para que ninguém da nossa casa se afaste de Vós.\n\nEu creio, Senhor, mas ajudai a minha falta de fé. Amém.",
+    enc: "Dezoito dias de fidelidade! A sua fé está mais firme do que você imagina." },
+  { day: 19, week: 3, date: "29/12", title: "Renovação do Coração", subtitle: "Deixar Deus fazer novas todas as coisas",
+    verse: "“Eis que faço novas todas as coisas.”", ref: "Apocalipse 21,5",
+    reflection: "Ano novo de verdade começa por dentro. Não adianta mudar o calendário e continuar com o mesmo coração pesado. Hoje vamos pedir a Deus um coração renovado, com novos hábitos de oração e de amor.",
+    prayer: "Deus que fazeis novas todas as coisas, eu, {nome}, Vos entrego o meu coração para ser renovado antes de 2027.\n\nTirai de mim o que envelheceu: a desconfiança, a impaciência, a tristeza que se instalou. Dai-me um coração novo, capaz de amar, de perdoar e de recomeçar quantas vezes for preciso. Renovai também o amor dentro de {familia}.\n\nQue o ano novo me encontre nova por dentro. Amém.",
+    enc: "Coração renovado, casa renovada. Faltam só dois dias para a consagração." },
+  { day: 20, week: 3, date: "30/12", title: "Gratidão e Planos Entregues", subtitle: "Colocar as 3 intenções de 2027 diante de Deus",
+    verse: "“Confia ao Senhor as tuas obras, e os teus projetos se realizarão.”", ref: "Provérbios 16,3",
+    reflection: "Véspera da Virada. Hoje é dia de olhar para as 3 intenções que você escreveu para 2027 e entregá-las a Deus, uma por uma. Quem entrega os planos não deixa de sonhar: só aprende a sonhar junto com Ele.",
+    prayer: "Senhor, na véspera do novo ano, eu, {nome}, Vos agradeço por tudo o que vivi em 2026 e entrego a Vós os meus planos para 2027.\n\nColoco diante de Vós as minhas 3 intenções: {intencoes}. Se forem da Vossa vontade, abençoai cada uma. Se precisarem ser mudadas, dai-me a graça de aceitar o Vosso caminho.\n\nAbençoai {familia} e preparai a nossa casa para a consagração de amanhã. Amém.",
+    enc: "Seus planos para 2027 estão nas mãos certas. Amanhã é a grande consagração!" },
+  { day: 21, week: 3, date: "31/12", title: "Consagração Solene da Casa na Virada", subtitle: "Consagrar a casa e a família para 2027",
+    verse: "“O Senhor te abençoe e te guarde! O Senhor faça brilhar sobre ti a sua face e te seja favorável! O Senhor volte para ti o seu rosto e te dê a paz!”", ref: "Números 6,24-26",
+    reflection: "Chegamos ao último dia de 2026 e ao último dia da nossa jornada. Se puder, reze esta consagração perto da meia-noite, de pé na porta de casa ou com a família reunida. Faça o sinal da cruz ao terminar.",
+    prayer: "Senhor Deus, Pai, Filho e Espírito Santo, neste último dia de 2026, eu, {nome}, consagro a Vós a minha casa e todos os que nela vivem e que eu amo: {familia}.\n\nConsagro a Vós cada porta e janela, cada quarto, a cozinha e a mesa, o trabalho, a saúde, as conversas e os sonhos de 2027. Coloco sob o Vosso cuidado as minhas 3 intenções: {intencoes}.\n\nNossa Senhora, cobri esta casa com o Vosso manto. Que em 2027 aqui reine a fé, a paz e o amor. Esta casa pertence a Deus. Amém.",
+    enc: "Casa consagrada, {nome}! Que 2027 seja um ano de Deus na sua família. Amém." }
+];
+
+const SEALS = [
+  { need: 1, icon: "🕊️", name: "Primeiro Passo", desc: "1º dia de oração firmado" },
+  { need: 7, icon: "🏠", name: "Casa Aliviada", desc: "7 dias: semana da limpeza" },
+  { need: 14, icon: "⭐", name: "Luz de Natal", desc: "14 dias: semana da família" },
+  { need: 18, icon: "🙏", name: "Fé Firme", desc: "18 dias de oração firmados" },
+  { need: 21, icon: "👑", name: "Selo de Ouro da Virada 2027", desc: "Os 21 dias concluídos", wide: true }
+];
+
+let store = loadJSON(APP_KEY, { onboarded: false, completed: [], completedDates: {}, seals: {}, certDate: "" });
+if (!Array.isArray(store.completed)) store.completed = [];
+function saveStore() { saveJSON(APP_KEY, store); }
+
+function navigate(route) { window.location.hash = "#/" + route; }
+function getRoute() { return (window.location.hash || "#/inicio").replace(/^#\/?/, "") || "inicio"; }
+function nextPendingDay() { for (let i = 1; i <= 21; i++) if (!store.completed.includes(i)) return i; return 21; }
+function calendarDay() {
+  const start = new Date(APP_CONFIG.startDate + "T00:00:00");
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  return Math.round((now - start) / 86400000) + 1;
+}
+function devotionStreak() {
+  const days = new Set(Object.values(store.completedDates || {}));
+  const d = new Date();
+  const today = days.has(todayKey(d));
+  if (!today) d.setDate(d.getDate() - 1);
+  let streak = 0;
+  while (days.has(todayKey(d))) { streak++; d.setDate(d.getDate() - 1); }
+  return { streak, today };
+}
+function unlockSeals() {
+  store.seals = store.seals || {};
+  let fresh = null;
+  SEALS.forEach((s) => { if (store.completed.length >= s.need && !store.seals[s.name]) { store.seals[s.name] = todayKey(); fresh = s; } });
+  if (store.completed.length === 21 && !store.certDate) store.certDate = todayKey();
+  return fresh;
+}
+function shareText(day) {
+  const corpo = store.completed.length === 21
+    ? "🕯️ Concluí os 21 dias e consagrei a minha casa para 2027! Que Deus abençoe o seu lar também."
+    : `🕯️ Hoje acendi a vela do Dia ${day} da minha jornada dos Últimos 21 Dias de 2026, preparando a minha casa para 2027.`;
+  return corpo + "\n\nQue a paz de Deus esteja na sua casa. Amém! 🙏";
+}
+
+let lastRoute = null;
+let justCompleted = 0;
+let justSeal = null;
+
+function updateNav(route) {
+  const base = route.startsWith("dia/") ? "inicio" : route;
+  document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.route === base));
+}
+
+function render() {
+  const route = getRoute();
+  updateNav(route);
+  if (route !== lastRoute) window.scrollTo({ top: 0, behavior: "instant" });
+  lastRoute = route;
+  const root = document.getElementById("appRoot");
+  if (!store.onboarded || !hasProfile()) { if (route === "inicio" || !hasProfile()) return renderWelcome(root); }
+  if (route.startsWith("dia/")) {
+    const n = parseInt(route.split("/")[1], 10);
+    return renderDay(root, DAYS.find((d) => d.day === n) || DAYS[0]);
+  }
+  if (route === "selos") return renderSeals(root);
+  if (route === "certificado") return renderCert(root);
+  if (route === "nomes") return renderNames(root);
+  renderHome(root);
+}
+
+function profileFields(prefix) {
+  return `
+    <div class="field">
+      <label for="${prefix}Nome">Seu nome</label>
+      <input id="${prefix}Nome" type="text" value="${escapeHtml(profile.nome)}" placeholder="Ex.: Maria Aparecida" maxlength="50" autocomplete="given-name" required>
+    </div>
+    <div class="field">
+      <label for="${prefix}Familia">Nomes da família, filhos e netos (opcional)</label>
+      <input id="${prefix}Familia" type="text" value="${escapeHtml(profile.familia)}" placeholder="Ex.: meu marido José, meus filhos Lucas e Ana" maxlength="140">
+      <small>Escreva como você costuma chamá-los na oração.</small>
+    </div>
+    ${[0, 1, 2].map((i) => `
+    <div class="field">
+      <label for="${prefix}I${i + 1}">${i + 1}ª intenção para 2027 (opcional)</label>
+      <input id="${prefix}I${i + 1}" type="text" value="${escapeHtml(profile.intencoes[i])}" placeholder="Ex.: ${escapeHtml(DEFAULT_INTENCOES[i])}" maxlength="90">
+    </div>`).join("")}`;
+}
+function readProfile(prefix) {
+  profile.nome = document.getElementById(prefix + "Nome").value.trim();
+  profile.familia = document.getElementById(prefix + "Familia").value.trim();
+  profile.intencoes = [1, 2, 3].map((i) => document.getElementById(prefix + "I" + i).value.trim());
+  saveProfile();
+}
+
+function renderWelcome(root) {
+  root.innerHTML = `
+    <section class="hero-banner">
+      <div class="hero-row">
+        <img src="${PADRE_PHOTO}" alt="Padre Gabriel">
+        <div>
+          <div class="kicker-light">Boas-vindas do Padre Gabriel</div>
+          <h1 style="font-size:1.32em; margin-top:4px;">Os Últimos 21 Dias de 2026</h1>
+        </div>
+      </div>
+      <p class="hero-desc">Antes do Dia 1, escreva seu nome, os nomes da sua família e as 3 intenções que você quer entregar a Deus para 2027. Eles vão aparecer dentro das 21 orações e no seu Certificado de Consagração da Casa.</p>
+    </section>
+    <section class="card">
+      <form id="welcomeForm">
+        ${profileFields("w")}
+        <button type="submit" class="btn btn-primary">Personalizar minhas 21 orações e começar →</button>
+      </form>
+    </section>`;
+  document.getElementById("welcomeForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    readProfile("w");
+    if (!hasProfile()) return;
+    store.onboarded = true;
+    saveStore();
+    lastRoute = null;
+    if (getRoute() !== "inicio") navigate("inicio"); else render();
+  });
+}
+
+function renderHome(root) {
+  const done = store.completed.length;
+  const pct = Math.round((done / 21) * 100);
+  const next = nextPendingDay();
+  const allDone = done === 21;
+  const cal = calendarDay();
+  const { streak, today } = devotionStreak();
+  let calHint;
+  if (cal < 1) calHint = "A jornada começa no calendário em 11/12. Você já pode rezar o Dia 1 quando quiser.";
+  else if (cal <= 21) calHint = `Pelo calendário, hoje é o Dia ${cal} (${DAYS[cal - 1].date}).` + (next < cal && !allDone ? " Se ficou algum dia para trás, reze no seu ritmo: cada vela acesa conta." : "");
+  else calHint = "A jornada do calendário terminou, mas as orações continuam aqui para você rezar quando quiser.";
+
+  let flameMsg;
+  if (allDone) flameMsg = "Jornada concluída. Que essa chama continue acesa em 2027.";
+  else if (today) flameMsg = `Chama acesa hoje. Amanhã, continue no Dia ${next}.`;
+  else if (streak > 0) flameMsg = `Reze o Dia ${next} hoje para manter a chama acesa.`;
+  else if (done > 0) flameMsg = `Sua chama espera por você. Reze o Dia ${next} hoje e acenda de novo.`;
+  else flameMsg = "Conclua o Dia 1 para acender a sua chama.";
+
+  const strip = WEEKS.map((w) => `<div class="week-row"><b>Semana ${w.n}</b><div class="week-candles">${
+    DAYS.filter((d) => d.week === w.n).map((d) => candleSVG(store.completed.includes(d.day))).join("")
+  }</div></div>`).join("");
+
+  root.innerHTML = `
+    <section class="hero-banner">
+      <div class="hero-row">
+        <img src="${PADRE_PHOTO}" alt="Padre Gabriel">
+        <div>
+          <div class="kicker-light">Jornada dos 21 Dias</div>
+          <h1 style="font-size:1.32em; margin-top:3px;">Paz e bem, ${escapeHtml(profile.nome)}!</h1>
+          <p class="hero-desc">${allDone ? "Você acendeu as 21 velas e consagrou a sua casa para 2027!" : "Uma vela por dia até a Virada, no seu ritmo."}</p>
+        </div>
+      </div>
+      <div class="week-strip" role="img" aria-label="${done} de 21 velas acesas">${strip}</div>
+      <div class="progress-wrap">
+        <div class="progress-top"><span>Velas acesas</span><span id="progressCount">${done} de 21 dias concluídos</span></div>
+        <div class="progress-bar"><span style="width:${pct}%"></span></div>
+      </div>
+      <button type="button" class="btn btn-primary" id="btnContinue">${allDone ? "📜 Ver meu Certificado 2027" : `🕯️ Rezar o Dia ${next} agora →`}</button>
+      <div class="cal-hint">${calHint}</div>
+    </section>
+
+    <section class="card flame-card ${streak > 0 || allDone ? "on" : ""}">
+      <div>${candleSVG(streak > 0 || allDone)}</div>
+      <div>
+        <div class="flame-title">Chama da Devoção</div>
+        <div class="flame-num" id="flameNum">${streak} ${streak === 1 ? "dia seguido" : "dias seguidos"}</div>
+        <div class="flame-sub">${flameMsg}</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="font-size:1.22em; margin-bottom:6px;">A Trilha das 21 Velas</h2>
+      <p class="muted" style="margin-bottom:6px;">Cada dia rezado acende uma vela. Toque em um dia para abrir a leitura e a sua oração.</p>
+      <div id="trail"></div>
+    </section>`;
+
+  document.getElementById("btnContinue").addEventListener("click", () => navigate(allDone ? "certificado" : "dia/" + next));
+  const trail = document.getElementById("trail");
+  WEEKS.forEach((w) => {
+    trail.insertAdjacentHTML("beforeend", `<div class="week-head"><h3>Semana ${w.n} · ${w.name}</h3><span>${w.range}</span></div><p class="week-desc">${w.desc}</p>`);
+    const list = document.createElement("div");
+    list.className = "trail";
+    DAYS.filter((d) => d.week === w.n).forEach((d) => {
+      const isDone = store.completed.includes(d.day);
+      const isCurrent = !allDone && d.day === next;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "trail-item" + (isDone ? " done" : "") + (isCurrent ? " current" : "");
+      b.innerHTML = `${candleSVG(isDone)}<span class="trail-text"><span class="trail-title">Dia ${d.day} · ${d.title}</span><span class="trail-sub">${d.subtitle}</span></span><span class="trail-chip">${isDone ? "✓ Acesa" : isCurrent ? "Próximo" : d.date}</span>`;
+      b.addEventListener("click", () => navigate("dia/" + d.day));
+      list.appendChild(b);
+    });
+    trail.appendChild(list);
+  });
+}
+
+function renderDay(root, d) {
+  const isDone = store.completed.includes(d.day);
+  const celebrate = justCompleted === d.day;
+  const newSeal = celebrate ? justSeal : null;
+  const w = WEEKS[d.week - 1];
+  const ritual = isDone
+    ? `<div class="ritual done ${celebrate ? "celebrate" : ""}" id="ritual" role="status">
+        <div class="ritual-candle">${candleSVG(true, "big")}</div>
+        <div class="ritual-kicker">Dia ${d.day} concluído · vela acesa</div>
+        <div class="priest-msg"><img src="${PADRE_PHOTO}" alt="Padre Gabriel"><p>“${escapeHtml(personalize(d.enc))}”<span>— Padre Gabriel</span></p></div>
+        ${newSeal ? `<div class="new-seal"><span class="new-seal-ico">${newSeal.icon}</span><span>Novo selo conquistado: <b>${newSeal.name}</b></span></div>` : ""}
+        ${store.completed.length === 21 ? `<button type="button" class="btn btn-primary" id="btnCert" style="margin-bottom:10px;">📜 Ver meu Certificado de Consagração 2027</button>` : ""}
+        <a class="btn btn-wa" id="btnShare" href="${waLink(shareText(d.day))}" target="_blank" rel="noopener">Compartilhar “Amém” no WhatsApp</a>
+        <button type="button" class="btn btn-ghost btn-sm" id="btnUndo" style="margin-top:8px;">Desmarcar este dia</button>
+      </div>`
+    : `<div class="ritual" id="ritual">
+        <div class="ritual-candle">${candleSVG(false, "big")}</div>
+        <p class="lead">Ao terminar a oração e as 3 jaculatórias, acenda sua vela e firme este dia.</p>
+        <button type="button" class="btn btn-success" id="btnLight">🕯️ Acender a vela e concluir o Dia ${d.day}</button>
+      </div>`;
+
+  root.innerHTML = `
+    <div><button type="button" class="btn btn-ghost btn-sm" id="btnBackHome">← Voltar para a trilha</button></div>
+    <article class="card">
+      <span class="badge ${isDone ? "badge-ok" : ""}">${isDone ? "✓ Vela acesa" : `Dia ${d.day} de 21 · ${d.date}`}</span>
+      <p class="muted" style="font-weight:700;">Semana ${w.n} · ${w.name}</p>
+      <h1 style="font-size:1.4em; margin-top:2px;">${d.title}</h1>
+      <p class="muted" style="margin-top:4px;">${d.subtitle}</p>
+      <div class="scripture">${d.verse}<cite>${d.ref}</cite></div>
+      <div class="section-block"><h3>1. Palavra do Padre Gabriel</h3><p>${escapeHtml(personalize(d.reflection))}</p></div>
+      <div class="prayer-card"><div class="prayer-kicker">2. Oração Personalizada do Dia ${d.day}</div><p>${escapeHtml(personalize(d.prayer))}</p></div>
+      <div class="beads-box">
+        <div style="font-weight:750; color:var(--navy); font-size:0.94em;">3. Reze 3 vezes tocando nas contas:</div>
+        <p style="font-style:italic; color:var(--blue); font-size:0.9em; margin-top:4px;">“Jesus, Maria e José, minha família vossa é.”</p>
+        <div class="beads-row" id="beadsRow">
+          <button type="button" class="bead">1</button><button type="button" class="bead">2</button><button type="button" class="bead">3</button>
+        </div>
+        <div id="beadsStatus" style="font-size:0.82em; color:var(--muted);">Toque em cada número ao rezar a jaculatória.</div>
+      </div>
+      <h3 style="font-size:1.06em; margin-top:18px;">4. Acenda a sua vela</h3>
+      ${ritual}
+      <div class="row-actions">
+        ${d.day > 1 ? `<button type="button" class="btn btn-secondary" id="btnPrev">← Dia ${d.day - 1}</button>` : ""}
+        ${d.day < 21 ? `<button type="button" class="btn btn-primary" id="btnNext">Ir para o Dia ${d.day + 1} →</button>` : `<button type="button" class="btn btn-primary" id="btnTrail">Ver minha trilha →</button>`}
+      </div>
+    </article>`;
+
+  document.getElementById("btnBackHome").addEventListener("click", () => navigate("inicio"));
+  if (d.day > 1) document.getElementById("btnPrev").addEventListener("click", () => navigate("dia/" + (d.day - 1)));
+  if (d.day < 21) document.getElementById("btnNext").addEventListener("click", () => navigate("dia/" + (d.day + 1)));
+  else document.getElementById("btnTrail").addEventListener("click", () => navigate("inicio"));
+  const cert = document.getElementById("btnCert");
+  if (cert) cert.addEventListener("click", () => navigate("certificado"));
+
+  document.querySelectorAll("#beadsRow .bead").forEach((b) => b.addEventListener("click", () => {
+    b.classList.toggle("lit");
+    const n = document.querySelectorAll("#beadsRow .bead.lit").length;
+    document.getElementById("beadsStatus").textContent = n === 3 ? "🙏 3 jaculatórias rezadas! Amém." : `${n} de 3 rezadas.`;
+  }));
+
+  const light = document.getElementById("btnLight");
+  if (light) light.addEventListener("click", () => {
+    if (store.completed.includes(d.day)) return; // trava toque duplo
+    store.completed = [...store.completed, d.day].sort((a, b) => a - b);
+    store.completedDates = { ...(store.completedDates || {}), [d.day]: todayKey() };
+    justCompleted = d.day;
+    justSeal = unlockSeals();
+    saveStore();
+    render();
+    justCompleted = 0;
+    justSeal = null;
+    const r = document.getElementById("ritual");
+    if (r && r.scrollIntoView) r.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  });
+  const undo = document.getElementById("btnUndo");
+  if (undo) undo.addEventListener("click", () => {
+    store.completed = store.completed.filter((x) => x !== d.day);
+    if (store.completedDates) delete store.completedDates[d.day];
+    if (store.completed.length < 21) store.certDate = "";
+    saveStore();
+    render();
+  });
+}
+
+function renderSeals(root) {
+  const done = store.completed.length;
+  const { streak } = devotionStreak();
+  const got = SEALS.filter((s) => done >= s.need).length;
+  root.innerHTML = `
+    <section class="card">
+      <span class="badge">Conquistas</span>
+      <h1 style="font-size:1.32em;">Seus Selos da Jornada</h1>
+      <p class="muted" style="margin-top:6px;">${got} de 5 selos conquistados · ${done} de 21 dias concluídos · Chama: ${streak} ${streak === 1 ? "dia seguido" : "dias seguidos"}.</p>
+    </section>
+    <section class="card">
+      <div class="seals" id="seals">${SEALS.map((s) => {
+        const on = done >= s.need;
+        const when = on && store.seals && store.seals[s.name] ? ` · ${brDate(store.seals[s.name])}` : "";
+        return `<div class="seal ${on ? "on" : ""} ${s.wide ? "wide" : ""}"><div class="seal-ico">${on ? s.icon : "🔒"}</div><div class="seal-name">${s.name}</div><div class="seal-desc">${on ? s.desc + when : `Conclua ${s.need} ${s.need === 1 ? "dia" : "dias"}`}</div></div>`;
+      }).join("")}</div>
+    </section>`;
+}
+
+function renderCert(root) {
+  const done = store.completed.length;
+  const complete = done === 21;
+  const fam = (profile.familia || "").trim();
+  root.innerHTML = `
+    <section class="cert" id="cert">
+      <div class="cert-cross">✝</div>
+      <div class="cert-kicker">Jornada dos Últimos 21 Dias de 2026</div>
+      <div class="cert-title">Cartão de Consagração da Casa</div>
+      <div class="cert-year">2027</div>
+      <p class="cert-text">Eu, <strong>${escapeHtml(profile.nome)}</strong>${fam ? `, junto com <strong>${escapeHtml(fam)}</strong>,` : ""} consagro a minha casa e a minha família a Deus para o ano de 2027, sob a proteção de Nossa Senhora.</p>
+      <ul class="cert-list">${[0, 1, 2].map((i) => `<li><b>${i + 1}.</b><span>${escapeHtml(intencao(i))}</span></li>`).join("")}</ul>
+      <div class="cert-seal ${complete ? "gold" : "pending"}"><span class="s-ico">${complete ? "👑" : "🔒"}</span>${complete ? "Selo de Ouro<br>2027" : "Aguardando<br>o Dia 21"}</div>
+      <div class="cert-status">${complete ? `Casa consagrada em ${brDate(store.certDate || todayKey())}` : `Será selado ao concluir os 21 dias · faltam ${21 - done}`}</div>
+      <div class="cert-sign">Padre Gabriel<small>Esta casa pertence a Deus.</small></div>
+    </section>
+    <section class="card no-print">
+      <button type="button" class="btn btn-primary" id="btnPrint">🖨️ Imprimir ou salvar em PDF</button>
+      <p class="muted" style="margin-top:10px; text-align:center;">Você também pode tirar um print desta tela para guardar no celular.</p>
+      <button type="button" class="btn btn-ghost" id="btnEditNames">✏️ Corrigir nomes ou intenções</button>
+    </section>`;
+  document.getElementById("btnPrint").addEventListener("click", () => window.print());
+  document.getElementById("btnEditNames").addEventListener("click", () => navigate("nomes"));
+}
+
+function renderNames(root) {
+  root.innerHTML = `
+    <section class="card">
+      <span class="badge">Personalização</span>
+      <h1 style="font-size:1.32em;">Meus Nomes e Intenções</h1>
+      <p class="muted" style="margin-top:6px;">Altere quando quiser: as 21 orações e o certificado se atualizam na hora.</p>
+      <form id="namesForm" style="margin-top:16px;">
+        ${profileFields("p")}
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </form>
+      <p id="savedMsg" class="hidden" style="margin-top:12px; color:var(--ok-ink); font-weight:700;">✓ Nomes e intenções atualizados!</p>
+    </section>
+    <section class="card">
+      <h2 style="font-size:1.12em; margin-bottom:8px;">Como salvar na tela inicial do celular</h2>
+      <p class="muted"><strong>Android (Chrome):</strong> toque nos 3 pontinhos no canto de cima e escolha “Adicionar à tela inicial”.<br><br><strong>iPhone (Safari):</strong> toque no botão de compartilhar (quadrado com seta) e escolha “Adicionar à Tela de Início”.</p>
+      <p class="muted" style="margin-top:14px;">Precisa de ajuda com o acesso? Fale com o suporte: <strong>${APP_CONFIG.supportEmail}</strong></p>
+    </section>`;
+  document.getElementById("namesForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    readProfile("p");
+    if (!hasProfile()) return;
+    document.getElementById("savedMsg").classList.remove("hidden");
+  });
+}
+
+bindTools();
+document.querySelectorAll(".nav-btn").forEach((b) => b.addEventListener("click", () => navigate(b.dataset.route)));
+window.addEventListener("hashchange", render);
+render();
+</script>
+</body>
+</html>
