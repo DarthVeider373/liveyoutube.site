@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#184D41">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Terço da Saúde 2027">
+<title>O Terço da Saúde e da Cura para 2027 — 7 Orações com São Padre Pio e Nossa Senhora de Lourdes</title>
+<style>
+  :root {
+    --bg: #F4F8F6;
+    --tint: #E7F1ED;
+    --surface: #FFFFFF;
+    --primary: #184D41;
+    --primary-dark: #10362D;
+    --sage: #2D705F;
+    --gold: #C9A04C;
+    --gold-dark: #87651D;
+    --ink: #182622;
+    --muted: #49605A;
+    --border: #D2E2DC;
+    --ok: #1E6B45;
+    --ok-bg: #E0F2E8;
+    --fs: 18px;
+    --r: 18px;
+  }
+  body[data-dark="true"] {
+    --bg: #0F1D19;
+    --tint: #172C26;
+    --surface: #162A24;
+    --primary: #AEE0CF;
+    --primary-dark: #0A1512;
+    --sage: #67B8A2;
+    --gold: #E0B963;
+    --gold-dark: #E8C77A;
+    --ink: #EAF2EF;
+    --muted: #B6CEC6;
+    --border: #2B483F;
+    --ok: #7BD1A4;
+    --ok-bg: #153526;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 var(--fs)/1.62 Georgia, "Times New Roman", serif;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+  }
+  button, input, textarea { font: inherit; }
+
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #184D41;
+    color: #F4F8F6;
+    border-bottom: 3px solid var(--gold);
+    padding: 8px 12px;
+    padding-top: calc(8px + env(safe-area-inset-top));
+  }
+  body[data-dark="true"] .topbar { background: #0A1512; }
+  .tb-row { display: flex; align-items: center; gap: 10px; max-width: 1040px; margin: 0 auto; }
+  .tb-icon { width: 38px; height: 38px; flex: none; display: block; }
+  .tb-title { flex: 1; min-width: 0; }
+  .tb-title b { display: block; font-size: 15.5px; line-height: 1.2; color: #F7DF9E; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tb-title small { display: block; font: 600 12px/1.3 system-ui, sans-serif; color: #D4E8E1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tools { display: flex; gap: 6px; flex: none; }
+  .tool {
+    min-width: 44px; height: 44px; border-radius: 12px;
+    border: 1px solid rgba(201, 160, 76, 0.5);
+    background: #236153; color: #F4F8F6;
+    font: 700 15px system-ui, sans-serif; cursor: pointer; padding: 0 8px;
+  }
+  body[data-dark="true"] .tool { background: #1A312A; }
+  .tool:disabled { opacity: .4; cursor: default; }
+  .tool[aria-pressed="true"] { background: var(--gold); color: #0F1D19; border-color: var(--gold); }
+
+  .shell { max-width: 1040px; margin: 0 auto; display: block; }
+  .sidebar { display: none; }
+
+  main {
+    max-width: 740px; margin: 0 auto;
+    padding: 16px 14px calc(92px + env(safe-area-inset-bottom));
+    display: flex; flex-direction: column; gap: 16px;
+  }
+
+  .bnav {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    background: #184D41;
+    border-top: 2px solid var(--gold);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  body[data-dark="true"] .bnav { background: #0A1512; }
+  .bnav-inner { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 740px; margin: 0 auto; }
+  .nav-btn {
+    background: transparent; border: 0; border-top: 3px solid transparent;
+    color: #D7EAE4; padding: 8px 4px 10px;
+    font: 700 12.5px/1.15 system-ui, sans-serif; cursor: pointer;
+    min-height: 60px; overflow-wrap: anywhere; text-align: center;
+  }
+  .nav-btn span { display: block; font-size: 19px; margin-bottom: 2px; }
+  .nav-btn.active { color: #F7DF9E; border-top-color: var(--gold); background: rgba(255, 255, 255, 0.08); }
+
+  @media (min-width: 900px) {
+    .shell { display: grid; grid-template-columns: 242px minmax(0, 1fr); gap: 22px; align-items: start; padding: 18px 18px 40px; }
+    .sidebar {
+      display: flex; flex-direction: column; gap: 6px;
+      position: sticky; top: 82px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 14px 10px;
+      box-shadow: 0 4px 16px rgba(24, 77, 65, 0.08);
+    }
+    .side-btn {
+      display: flex; align-items: center; gap: 10px; width: 100%;
+      border: 0; border-radius: 12px; background: transparent; color: var(--ink);
+      padding: 12px; text-align: left; cursor: pointer;
+      font: 700 15px/1.25 system-ui, sans-serif;
+    }
+    .side-btn:hover { background: var(--tint); }
+    .side-btn.active { background: #184D41; color: #F7DF9E; }
+    body[data-dark="true"] .side-btn.active { background: #1F4D41; color: #F7DF9E; }
+    .bnav { display: none; }
+    main { padding: 0 0 40px; max-width: none; }
+  }
+
+  .hero {
+    background: linear-gradient(155deg, #184D41 0%, #2D705F 60%, #123B32 100%);
+    color: #F4F8F6; border-radius: 22px; padding: 24px 18px 22px;
+    text-align: center; border: 2px solid var(--gold);
+    box-shadow: 0 10px 26px rgba(24, 77, 65, 0.22);
+  }
+  .hero-art { width: 84px; height: 84px; margin: 0 auto 10px; display: block; }
+  .eyebrow { display: inline-block; font: 700 12px/1.3 system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase; color: #F7DF9E; margin-bottom: 6px; }
+  .hero h1 { margin: 0; font-size: 1.48em; line-height: 1.24; color: #FFFFFF; }
+  .hero p { margin: 10px auto 0; max-width: 540px; font-style: italic; color: #E2F1EC; font-size: .95em; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--r); padding: 18px 16px;
+    box-shadow: 0 3px 12px rgba(24, 77, 65, 0.06);
+  }
+  .card-feature { border: 2px solid var(--gold); background: linear-gradient(180deg, var(--surface), var(--tint)); }
+  .card-install { background: var(--tint); border: 1.5px solid var(--gold); display: flex; flex-direction: column; gap: 10px; }
+
+  .kicker { font: 700 .76em/1.3 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--sage); }
+  h1 { font-size: 1.35em; line-height: 1.25; margin: .25em 0; color: var(--primary); }
+  h2 { font-size: 1.14em; line-height: 1.28; margin: 0 0 .42em; color: var(--primary); }
+  .muted { color: var(--muted); }
+  .small { font-size: .86em; }
+
+  .prog { margin: 10px 0 14px; }
+  .prog-top { display: flex; justify-content: space-between; font: 700 .84em/1.3 system-ui, sans-serif; color: var(--primary); }
+  .prog-bar { height: 13px; border-radius: 999px; background: var(--border); overflow: hidden; margin-top: 6px; }
+  .prog-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--sage), var(--gold)); transition: width .35s ease; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    width: 100%; min-height: 54px; border: 0; border-radius: 14px;
+    padding: 12px 16px; font: 700 .95em/1.25 system-ui, sans-serif;
+    cursor: pointer; text-align: center; text-decoration: none;
+  }
+  .btn-gold { background: linear-gradient(180deg, #DCAC54, #B8862D); color: #1A1407; box-shadow: 0 4px 12px rgba(201, 160, 76, 0.35); }
+  .btn-primary { background: #184D41; color: #F4F8F6; border: 1px solid var(--gold); }
+  .btn-ok { background: var(--ok); color: #FFF; }
+  body[data-dark="true"] .btn-ok { color: #0B1B13; }
+  .btn-ghost { background: transparent; color: var(--primary); border: 2px solid var(--border); }
+  .btn-sm { min-height: 44px; width: auto; padding: 8px 13px; font-size: .84em; }
+  .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+
+  .list-prayers { display: flex; flex-direction: column; gap: 10px; }
+  .p-btn {
+    display: flex; gap: 12px; align-items: center; width: 100%; text-align: left;
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px;
+    padding: 13px 12px; cursor: pointer; color: var(--ink); min-height: 70px;
+  }
+  .p-btn.on { border-color: var(--ok); background: var(--ok-bg); }
+  .p-n {
+    flex: none; width: 44px; height: 44px; border-radius: 12px;
+    background: #184D41; color: #F7DF9E; display: grid; place-items: center;
+    font: 700 18px system-ui, sans-serif;
+  }
+  .p-btn.on .p-n { background: var(--ok); color: #FFF; }
+  body[data-dark="true"] .p-btn.on .p-n { color: #0B1B13; }
+  .p-t { min-width: 0; flex: 1; }
+  .p-t b { display: block; font-size: .95em; line-height: 1.3; color: var(--primary); }
+  .p-t small { display: block; color: var(--muted); font: 600 .76em/1.35 system-ui, sans-serif; margin-top: 3px; }
+
+  .verse {
+    border-left: 5px solid var(--gold); background: var(--tint);
+    padding: 12px 14px; border-radius: 0 12px 12px 0; font-style: italic; margin: 14px 0;
+  }
+  .verse cite { display: block; font: 700 .8em system-ui, sans-serif; font-style: normal; margin-top: 6px; color: var(--sage); }
+  .note-box { background: var(--tint); border: 1px solid var(--gold); border-radius: 14px; padding: 12px 14px; margin: 12px 0; }
+  .prayer {
+    border: 2px solid var(--gold); border-radius: 16px; padding: 16px 14px;
+    margin: 14px 0; background: var(--bg);
+  }
+  .prayer-h { font: 700 .78em system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; color: var(--gold-dark); margin-bottom: 8px; }
+  .prayer p { margin: 0; }
+  .done-box {
+    background: var(--ok-bg); color: var(--ok); border: 2px solid var(--ok);
+    border-radius: 16px; padding: 15px 14px; text-align: center; font-weight: 700; margin-top: 12px;
+  }
+
+  .field { margin-bottom: 12px; }
+  .field label { display: block; font-weight: 700; margin-bottom: 6px; color: var(--primary); font-size: .92em; }
+  .field input, .field textarea {
+    width: 100%; min-height: 50px; border: 2px solid var(--border);
+    border-radius: 12px; padding: 10px 12px; background: var(--bg); color: var(--ink);
+  }
+  .field textarea { min-height: 86px; resize: vertical; }
+  .field input:focus, .field textarea:focus { outline: 3px solid rgba(201, 160, 76, 0.35); border-color: var(--gold); }
+
+  .list { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .item { border: 1.5px solid var(--border); border-radius: 14px; padding: 13px 12px; background: var(--bg); display: flex; flex-direction: column; gap: 8px; }
+  .item.grace { border-color: var(--ok); background: var(--ok-bg); }
+  .item-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn-toggle {
+    min-height: 44px; padding: 8px 12px; border-radius: 11px; border: 1.5px solid var(--sage);
+    background: var(--surface); color: var(--primary); font: 700 .8em/1.2 system-ui, sans-serif; cursor: pointer;
+  }
+  .item.grace .btn-toggle { border-color: var(--ok); background: var(--ok); color: #FFF; }
+  body[data-dark="true"] .item.grace .btn-toggle { color: #0B1B13; }
+  .btn-del { min-width: 44px; min-height: 44px; border-radius: 11px; border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer; }
+
+  .step-row { display: flex; gap: 10px; align-items: flex-start; margin: 10px 0; }
+  .step-n { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--sage); color: #FFF; display: grid; place-items: center; font: 700 14px system-ui, sans-serif; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%);
+    background: #182622; color: #F4F8F6; border: 1px solid var(--gold);
+    padding: 10px 16px; border-radius: 999px; font: 700 14px system-ui, sans-serif;
+    z-index: 50; box-shadow: 0 6px 18px rgba(0,0,0,0.3); max-width: 92vw; text-align: center;
+  }
+  @media (max-width: 440px) {
+    .btn-row { grid-template-columns: 1fr; }
+    .nav-btn { font-size: 11.5px; }
+  }
+</style>
+</head>
+<body data-dark="false">
+<header class="topbar">
+  <div class="tb-row">
+    <svg class="tb-icon" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="30" fill="#10362D" stroke="#C9A04C" stroke-width="2.5"/>
+      <path d="M29 14h6v15h15v6H35v15h-6V35H14v-6h15z" fill="#C9A04C"/>
+      <circle cx="32" cy="32" r="5" fill="#F4F8F6"/>
+    </svg>
+    <div class="tb-title">
+      <b>Terço da Saúde e da Cura 2027</b>
+      <small id="topStatus">💚 0 de 7 orações rezadas</small>
+    </div>
+    <div class="tools">
+      <button type="button" class="tool" id="btnFontDown" aria-label="Diminuir letra">A−</button>
+      <button type="button" class="tool" id="btnFontUp" aria-label="Aumentar letra">A+</button>
+      <button type="button" class="tool" id="btnDark" aria-pressed="false" aria-label="Modo Noite">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Menu do portal">
+    <button type="button" class="side-btn" data-route="oracoes">💚 7 Orações</button>
+    <button type="button" class="side-btn" data-route="caderno">📋 Caderno de Saúde</button>
+    <button type="button" class="side-btn" data-route="nomes">✨ Meus 5 Nomes</button>
+    <button type="button" class="side-btn" data-route="instalar">📲 Instalar no Celular</button>
+  </aside>
+  <main id="appRoot"></main>
+</div>
+
+<nav class="bnav" aria-label="Navegação principal">
+  <div class="bnav-inner">
+    <button type="button" class="nav-btn" data-route="oracoes"><span>💚</span>7 Orações</button>
+    <button type="button" class="nav-btn" data-route="caderno"><span>📋</span>Caderno de Saúde</button>
+    <button type="button" class="nav-btn" data-route="nomes"><span>✨</span>Meus 5 Nomes</button>
+  </div>
+</nav>
+
+<script>
+(function () {
+  "use strict";
+  const KEY = "terco_saude_2027_v1";
+
+  const PRAYERS = [
+    {
+      id: 1,
+      title: "Oração pelo Alívio das Dores no Corpo",
+      sub: "Com São Padre Pio",
+      verse: "“Ele mesmo tomou sobre si as nossas enfermidades.”",
+      cite: "Mateus 8,17",
+      text: "Senhor Jesus, Médico Divino das almas e dos corpos, pela intercessão de São Padre Pio, eu, {{nome}}, apresento hoje cada dor física, cansaço e enfermidade que aflige a mim e a {{nomes5}}. Tocai com Vossas mãos chagadas os lugares do corpo que doem, devolvei o vigor, a mobilidade e o alívio, e dai-nos força serena para cada dia de dois mil e vinte e sete. Amém."
+    },
+    {
+      id: 2,
+      title: "Oração Antes de Exames, Consultas e Cirurgias",
+      sub: "Com Nossa Senhora de Lourdes",
+      verse: "“Entrega o teu caminho ao Senhor, confia nele, e Ele agirá.”",
+      cite: "Salmo 37,5",
+      text: "Nossa Senhora de Lourdes, Saúde dos Enfermos, eu, {{nome}}, coloco sob o Vosso manto azul os exames, as consultas, os tratamentos e os médicos que cuidam de mim e de {{nomes5}}. Dai sabedoria exata aos profissionais da saúde, afastai o pânico da sala de espera e concedei-nos resultados de paz, clareza e cura completa. Amém."
+    },
+    {
+      id: 3,
+      title: "Oração pelo Sono Tranquilo e Contra a Ansiedade",
+      sub: "Inspirada em São Padre Pio",
+      verse: "“Em paz me deito e logo adormeço, porque só Tu, Senhor, me fazes viver seguro.”",
+      cite: "Salmo 4,9",
+      text: "São Padre Pio, vós que ensinastes ao mundo a rezar, esperar e não se preocupar, intercedei hoje pela mente e pelas noites de {{nome}} e de {{nomes5}}. Acalmai a pressão no peito, silenciai os pensamentos acelerados e derramai sobre o nosso travesseiro um sono profundo, leve e curativo. Amém."
+    },
+    {
+      id: 4,
+      title: "Oração pela Saúde dos Pais e dos Idosos da Família",
+      sub: "Proteção e cuidado para os cabelos brancos",
+      verse: "“Até a vossa velhice eu serei o mesmo, até os cabelos brancos eu vos carregarei.”",
+      cite: "Isaías 46,4",
+      text: "Senhor de infinita misericórdia, eu, {{nome}}, agradeço pela vida dos nossos pais e dos idosos amados, apresentando especialmente {{nomes5}}. Guardai a memória, o coração, os ossos e o caminhar de cada um deles em dois mil e vinte e sete. Livrai-os de quedas, solidão e enfermidades graves, e cercai-os de cuidado e carinho. Amém."
+    },
+    {
+      id: 5,
+      title: "Oração pela Saúde e Proteção dos Filhos e Netos",
+      sub: "Com Nossa Senhora de Lourdes e São Padre Pio",
+      verse: "“O Senhor te guardará de todo mal; Ele guardará a tua vida.”",
+      cite: "Salmo 121,7",
+      text: "Nossa Senhora de Lourdes e São Padre Pio, eu, {{nome}}, consagro ao vosso cuidado a saúde do corpo e da alma dos nossos filhos, netos e entes queridos: {{nomes5}}. Guardai-os contra doenças repentinas, acidentes, depressão e todo perigo oculto em cada dia de dois mil e vinte e sete. Amém."
+    },
+    {
+      id: 6,
+      title: "Oração Eficaz de São Padre Pio ao Sagrado Coração",
+      sub: "Pelos pedidos de cura",
+      verse: "“Pedi e recebereis, para que a vossa alegria seja completa.”",
+      cite: "João 16,24",
+      text: "Ó meu Jesus, que dissestes: “Em verdade vos digo, pedi e recebereis, procurai e achareis, batei e abrir-se-á”, eis que eu, {{nome}}, bato, procuro e peço a graça da saúde e da cura para mim e para {{nomes5}}. Sagrado Coração de Jesus, eu confio e espero em Vós! Pela intercessão de São Padre Pio, escutai o clamor do meu coração e derramai Vossa misericórdia sobre nossa casa. Amém."
+    },
+    {
+      id: 7,
+      title: "Oração da Água de Lourdes",
+      sub: "Para abençoar o copo d’água em casa",
+      note: "Segure um copo de água limpa em suas mãos e reze com fé antes de beber, recordando a fonte que brotou na gruta de Lourdes.",
+      text: "Senhor Jesus, Fonte de Água Viva, pela intercessão de Nossa Senhora de Lourdes, abençoai esta água que agora seguro em minhas mãos por {{nome}} e por {{nomes5}}. Que ela seja sinal da Vossa graça, trazendo frescor ao corpo, serenidade à alma e confiança firme no Vosso amor que cura e sustenta. Nossa Senhora de Lourdes, rogai por nós! Amém."
+    }
+  ];
+
+  const DEFAULT = {
+    nome: "",
+    nomes: ["", "", "", "", ""],
+    done: [],
+    intentions: {},
+    notes: [],
+    fontSize: 18,
+    dark: false
+  };
+
+  function load() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (raw && typeof raw === "object") {
+        const merged = Object.assign({}, DEFAULT, raw);
+        if (!Array.isArray(merged.nomes) || merged.nomes.length !== 5) merged.nomes = ["", "", "", "", ""];
+        return merged;
+      }
+    } catch (_) {}
+    return Object.assign({}, DEFAULT);
+  }
+  let state = load();
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) {}
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function formatNames5() {
+    const list = (state.nomes || []).map(x => (x || "").trim()).filter(Boolean);
+    if (!list.length) return "toda a minha família";
+    if (list.length === 1) return list[0];
+    return list.slice(0, -1).join(", ") + " e " + list[list.length - 1];
+  }
+
+  function fillText(tpl) {
+    const nome = (state.nome || "").trim() || "alma querida";
+    return tpl.replace(/\{\{nome\}\}/g, nome).replace(/\{\{nomes5\}\}/g, formatNames5());
+  }
+
+  function nextPrayer() {
+    for (let i = 1; i <= 7; i++) {
+      if (!state.done.includes(i)) return i;
+    }
+    return 1;
+  }
+
+  function toast(msg) {
+    const old = document.querySelector(".toast");
+    if (old) old.remove();
+    const el = document.createElement("div");
+    el.className = "toast";
+    el.textContent = msg;
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 2500);
+  }
+
+  let lastTap = 0;
+  function guardTap() {
+    const now = Date.now();
+    if (now - lastTap < 450) return false;
+    lastTap = now;
+    return true;
+  }
+
+  function applyPrefs() {
+    const fs = Math.min(26, Math.max(16, Number(state.fontSize) || 18));
+    state.fontSize = fs;
+    document.documentElement.style.setProperty("--fs", fs + "px");
+    document.body.dataset.dark = state.dark ? "true" : "false";
+    document.getElementById("btnFontDown").disabled = fs <= 16;
+    document.getElementById("btnFontUp").disabled = fs >= 26;
+    document.getElementById("btnDark").setAttribute("aria-pressed", state.dark ? "true" : "false");
+    document.getElementById("topStatus").textContent = `💚 ${state.done.length} de 7 orações rezadas`;
+  }
+
+  document.getElementById("btnFontDown").addEventListener("click", () => {
+    state.fontSize = Math.max(16, (state.fontSize || 18) - 2);
+    save(); applyPrefs();
+  });
+  document.getElementById("btnFontUp").addEventListener("click", () => {
+    state.fontSize = Math.min(26, (state.fontSize || 18) + 2);
+    save(); applyPrefs();
+  });
+  document.getElementById("btnDark").addEventListener("click", () => {
+    state.dark = !state.dark;
+    save(); applyPrefs();
+  });
+
+  function go(r) { location.hash = "#/" + r; }
+  function parseRoute() { return (location.hash || "#/oracoes").replace(/^#\/?/, "") || "oracoes"; }
+  function markNav(route) {
+    const base = route.startsWith("oracao/") ? "oracoes" : route;
+    document.querySelectorAll("[data-route]").forEach(b => {
+      b.classList.toggle("active", b.getAttribute("data-route") === base);
+    });
+  }
+
+  function renderOracoes() {
+    const count = state.done.length;
+    const p = Math.round((count / 7) * 100);
+    const nxt = nextPrayer();
+    return `
+      <section class="hero">
+        <svg class="hero-art" viewBox="0 0 84 84" aria-hidden="true">
+          <circle cx="42" cy="42" r="39" fill="rgba(255,255,255,0.08)" stroke="#C9A04C" stroke-width="2"/>
+          <path d="M38 18h8v20h20v8H46v20h-8V46H18v-8h20z" fill="#C9A04C"/>
+          <circle cx="42" cy="42" r="6" fill="#F4F8F6"/>
+        </svg>
+        <div class="eyebrow">✦ ÁGUAS DE LOURDES &amp; PAZ DE PADRE PIO ✦</div>
+        <h1>O Terço da Saúde e da Cura para 2027</h1>
+        <p>7 orações guiadas com São Padre Pio e Nossa Senhora de Lourdes personalizadas para você e sua família.</p>
+      </section>
+
+      <section class="card card-feature">
+        <div class="kicker">Seu acompanhamento de saúde</div>
+        <h2>7 Orações de Cura e Alívio</h2>
+        <div class="prog">
+          <div class="prog-top"><span>${count} de 7 rezadas</span><span>${p}% concluído</span></div>
+          <div class="prog-bar"><span style="width:${p}%"></span></div>
+        </div>
+        <button type="button" class="btn btn-gold" data-go="oracao/${nxt}">${count > 0 ? "▶ Continuar minhas orações" : "▶ Começar minha jornada"}</button>
+      </section>
+
+      <section class="card card-install">
+        <div>
+          <h2>📲 Coloque na tela do celular</h2>
+          <p class="muted small" style="margin:0;">Deixe o Terço da Saúde acessível em um toque, sem baixar aplicativo.</p>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" data-go="instalar">Ver passo a passo →</button>
+      </section>
+
+      <section class="list-prayers">
+        ${PRAYERS.map(pr => {
+          const on = state.done.includes(pr.id);
+          return `
+            <button type="button" class="p-btn ${on ? "on" : ""}" data-go="oracao/${pr.id}">
+              <div class="p-n">${on ? "✓" : pr.id}</div>
+              <div class="p-t">
+                <b>${pr.id}. ${pr.title}</b>
+                <small>${pr.sub} • ${on ? "Rezadas ✓" : "Toque para rezar"}</small>
+              </div>
+            </button>
+          `;
+        }).join("")}
+      </section>
+    `;
+  }
+
+  function renderPrayer(id) {
+    const pr = PRAYERS.find(x => x.id === id) || PRAYERS[0];
+    const on = state.done.includes(pr.id);
+    const intent = state.intentions[pr.id] || "";
+    return `
+      <section class="card">
+        <div class="kicker">Oração ${pr.id} de 7 · ${pr.sub}</div>
+        <h1>${on ? "💚 " : ""}${pr.title}</h1>
+        ${pr.verse ? `<blockquote class="verse">${pr.verse}<cite>${pr.cite}</cite></blockquote>` : ""}
+        ${pr.note ? `<div class="note-box"><b>Nota pastoral:</b> ${pr.note}</div>` : ""}
+        <div class="prayer">
+          <div class="prayer-h">Oração Personalizada</div>
+          <p>${esc(fillText(pr.text))}</p>
+        </div>
+
+        <div class="field">
+          <label for="fIntent">Minha intenção de saúde de hoje (salva no celular)</label>
+          <textarea id="fIntent" placeholder="Escreva um exame, dor, nome ou agradecimento...">${esc(intent)}</textarea>
+        </div>
+
+        ${on ? `
+          <div class="done-box">💚 Oração ${pr.id} concluída com fé!</div>
+        ` : `
+          <button type="button" class="btn btn-ok" id="btnDone" data-id="${pr.id}">✓ Concluir oração de hoje</button>
+        `}
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-ghost" data-go="oracoes">← Todas as 7 Orações</button>
+          ${pr.id < 7
+            ? `<button type="button" class="btn btn-gold" data-go="oracao/${pr.id + 1}">Próxima (${pr.id + 1}) →</button>`
+            : `<button type="button" class="btn btn-gold" data-go="caderno">Abrir Caderno de Saúde →</button>`}
+        </div>
+      </section>
+    `;
+  }
+
+  function renderCaderno() {
+    const items = state.notes || [];
+    return `
+      <section class="card">
+        <div class="kicker">Exames, pedidos e graças de cura</div>
+        <h1>📋 Caderno de Saúde 2027</h1>
+        <p class="muted" style="margin:0 0 12px;">Anote pedidos pela saúde, datas de exames ou agradecimentos e marque cada graça alcançada.</p>
+        <form id="fNote">
+          <div class="field">
+            <label for="nText">Pedido ou agradecimento de saúde</label>
+            <textarea id="nText" required placeholder="Ex.: Exame da minha mãe dia 15, alívio das dores no joelho..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">💚 Guardar no Caderno</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Anotações (${items.length})</h2>
+        ${items.length === 0 ? `<p class="muted small">Nenhuma anotação ainda. Registre acima o seu primeiro pedido de saúde.</p>` : `
+          <ul class="list">
+            ${items.map(it => `
+              <li class="item ${it.grace ? "grace" : ""}">
+                <div><b>${it.grace ? "✨" : "💚"} ${esc(it.text)}</b></div>
+                <div class="item-actions">
+                  <button type="button" class="btn-toggle" data-toggle-note="${it.id}">
+                    ${it.grace ? "✨ Graça Alcançada!" : "💚 Em Oração → Marcar Graça"}
+                  </button>
+                  <button type="button" class="btn-del" data-del-note="${it.id}" aria-label="Remover">✕</button>
+                </div>
+              </li>
+            `).join("")}
+          </ul>
+        `}
+      </section>
+    `;
+  }
+
+  function renderNomes() {
+    return `
+      <section class="card">
+        <div class="kicker">Personalização para toda a família</div>
+        <h1>✨ Meus 5 Nomes de Saúde</h1>
+        <p class="muted" style="margin:0 0 14px;">Coloque seu nome e até 5 pessoas queridas para entrarem automaticamente nas 7 orações de cura.</p>
+        <form id="fNomes">
+          <div class="field">
+            <label for="mNome">Seu nome</label>
+            <input id="mNome" value="${esc(state.nome)}" placeholder="Ex.: Aparecida">
+          </div>
+          ${[0, 1, 2, 3, 4].map(i => `
+            <div class="field">
+              <label for="fn${i}">Familiar ${i + 1} (opcional)</label>
+              <input id="fn${i}" value="${esc(state.nomes[i] || "")}" placeholder="Ex.: nome de pai, mãe, esposo(a), filho(a) ou neto(a)">
+            </div>
+          `).join("")}
+          <button type="submit" class="btn btn-gold">Salvar Meus Nomes →</button>
+        </form>
+      </section>
+    `;
+  }
+
+  function renderInstalar() {
+    return `
+      <section class="card">
+        <div class="kicker">Acesso com 1 toque</div>
+        <h1>📲 Coloque o Terço da Saúde na tela do celular</h1>
+        <h2 style="margin-top:12px;">Android (Chrome)</h2>
+        <div class="step-row"><div class="step-n">1</div><div>Toque nos <b>três pontinhos (⋮)</b> no canto superior direito.</div></div>
+        <div class="step-row"><div class="step-n">2</div><div>Toque em <b>“Adicionar à tela inicial”</b>.</div></div>
+        <div class="step-row"><div class="step-n">3</div><div>Confirme em <b>“Adicionar”</b>.</div></div>
+
+        <h2 style="margin-top:16px;">iPhone (Safari)</h2>
+        <div class="step-row"><div class="step-n">1</div><div>Toque em <b>Compartilhar (quadrado com seta)</b> na barra inferior.</div></div>
+        <div class="step-row"><div class="step-n">2</div><div>Toque em <b>“Adicionar à Tela de Início”</b>.</div></div>
+        <div class="step-row"><div class="step-n">3</div><div>Toque em <b>“Adicionar”</b> no topo.</div></div>
+
+        <div style="margin-top:16px;">
+          <button type="button" class="btn btn-primary" data-go="oracoes">← Voltar às 7 Orações</button>
+        </div>
+      </section>
+    `;
+  }
+
+  function render() {
+    applyPrefs();
+    const route = parseRoute();
+    markNav(route);
+    const root = document.getElementById("appRoot");
+    if (route === "oracoes") root.innerHTML = renderOracoes();
+    else if (route.startsWith("oracao/")) root.innerHTML = renderPrayer(parseInt(route.split("/")[1], 10) || 1);
+    else if (route === "caderno") root.innerHTML = renderCaderno();
+    else if (route === "nomes") root.innerHTML = renderNomes();
+    else if (route === "instalar") root.innerHTML = renderInstalar();
+    else root.innerHTML = renderOracoes();
+
+    document.querySelectorAll("[data-go]").forEach(el => {
+      el.addEventListener("click", () => go(el.getAttribute("data-go")));
+    });
+
+    const fIntent = document.getElementById("fIntent");
+    if (fIntent && route.startsWith("oracao/")) {
+      const id = parseInt(route.split("/")[1], 10) || 1;
+      fIntent.addEventListener("input", () => {
+        state.intentions[id] = fIntent.value;
+        save();
+      });
+    }
+
+    const btnDone = document.getElementById("btnDone");
+    if (btnDone) {
+      btnDone.addEventListener("click", () => {
+        if (!guardTap()) return;
+        const id = parseInt(btnDone.getAttribute("data-id"), 10);
+        if (!state.done.includes(id)) {
+          state.done.push(id);
+          state.done.sort((a, b) => a - b);
+          save();
+          toast("💚 Oração registrada!");
+          render();
+        }
+      });
+    }
+
+    const fNote = document.getElementById("fNote");
+    if (fNote) {
+      fNote.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!guardTap()) return;
+        const text = document.getElementById("nText").value.trim();
+        if (!text) return;
+        state.notes.unshift({ id: String(Date.now()), text, grace: false });
+        save();
+        toast("📋 Salvo no Caderno de Saúde!");
+        render();
+      });
+    }
+
+    document.querySelectorAll("[data-toggle-note]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (!guardTap()) return;
+        const id = btn.getAttribute("data-toggle-note");
+        const it = state.notes.find(x => x.id === id);
+        if (it) { it.grace = !it.grace; save(); render(); }
+      });
+    });
+
+    document.querySelectorAll("[data-del-note]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = btn.getAttribute("data-del-note");
+        state.notes = state.notes.filter(x => x.id !== id);
+        save(); render();
+      });
+    });
+
+    const fNomes = document.getElementById("fNomes");
+    if (fNomes) {
+      fNomes.addEventListener("submit", (e) => {
+        e.preventDefault();
+        state.nome = document.getElementById("mNome").value.trim();
+        state.nomes = [0, 1, 2, 3, 4].map(i => document.getElementById("fn" + i).value.trim());
+        save();
+        toast("✨ Nomes salvos nas 7 orações!");
+        go("oracoes");
+      });
+    }
+
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  document.querySelectorAll("[data-route]").forEach(b => {
+    b.addEventListener("click", () => go(b.getAttribute("data-route")));
+  });
+  window.addEventListener("hashchange", render);
+  render();
+})();
+</script>
+</body>
+</html>

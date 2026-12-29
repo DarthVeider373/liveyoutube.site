@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5E1F32">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Novena Santa Rita">
+<title>Novena das Causas Impossíveis com Santa Rita de Cássia • Portal de Oração | Padre Gabriel</title>
+<style>
+  :root {
+    --bg: #FCF8F3;
+    --tint: #F6ECE6;
+    --surface: #FFFFFF;
+    --primary: #5E1F32;
+    --primary-dark: #421322;
+    --ruby: #9E2B48;
+    --ruby-soft: #FBECEF;
+    --gold: #C89B49;
+    --gold-dark: #8A651E;
+    --ink: #261B1F;
+    --muted: #5F4D53;
+    --border: #E8D9D2;
+    --ok: #1E6B45;
+    --ok-bg: #E3F3EA;
+    --fs: 18px;
+    --r: 18px;
+  }
+  body[data-dark="true"] {
+    --bg: #1A1014;
+    --tint: #2A1920;
+    --surface: #25171D;
+    --primary: #F0C4CF;
+    --primary-dark: #140B0E;
+    --ruby: #E66D8A;
+    --ruby-soft: #361C25;
+    --gold: #DFB562;
+    --gold-dark: #E8C57B;
+    --ink: #F5ECEE;
+    --muted: #CEB8BE;
+    --border: #482C37;
+    --ok: #7BD1A4;
+    --ok-bg: #163325;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 var(--fs)/1.62 Georgia, "Times New Roman", serif;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+  }
+  button, input, textarea, select { font: inherit; }
+
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: #5E1F32;
+    color: #FCF8F3;
+    border-bottom: 3px solid var(--gold);
+    padding: 8px 12px;
+    padding-top: calc(8px + env(safe-area-inset-top));
+  }
+  body[data-dark="true"] .topbar { background: #140B0E; }
+  .tb-row { display: flex; align-items: center; gap: 10px; max-width: 1060px; margin: 0 auto; }
+  .tb-rose { width: 38px; height: 38px; flex: none; display: block; }
+  .tb-title { flex: 1; min-width: 0; }
+  .tb-title b { display: block; font-size: 15.5px; line-height: 1.2; color: #F7DC9F; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tb-title small { display: block; font: 600 12px/1.3 system-ui, sans-serif; color: #EAD5DA; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tools { display: flex; gap: 6px; flex: none; }
+  .tool {
+    min-width: 44px; height: 44px; border-radius: 12px;
+    border: 1px solid rgba(200, 155, 73, 0.5);
+    background: #74283F; color: #FCF8F3;
+    font: 700 15px system-ui, sans-serif; cursor: pointer; padding: 0 8px;
+  }
+  body[data-dark="true"] .tool { background: #2D1B22; }
+  .tool:disabled { opacity: .4; cursor: default; }
+  .tool[aria-pressed="true"] { background: var(--gold); color: #1A1014; border-color: var(--gold); }
+
+  .shell { max-width: 1060px; margin: 0 auto; display: block; }
+  .sidebar { display: none; }
+
+  main {
+    max-width: 760px; margin: 0 auto;
+    padding: 16px 14px calc(94px + env(safe-area-inset-bottom));
+    display: flex; flex-direction: column; gap: 16px;
+  }
+
+  .bnav {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    background: #5E1F32;
+    border-top: 2px solid var(--gold);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  body[data-dark="true"] .bnav { background: #140B0E; }
+  .bnav-inner {
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    max-width: 760px; margin: 0 auto;
+  }
+  .nav-btn {
+    background: transparent; border: 0; border-top: 3px solid transparent;
+    color: #EBD8DC; padding: 7px 2px 9px;
+    font: 700 11.5px/1.15 system-ui, sans-serif; cursor: pointer;
+    min-height: 60px; overflow-wrap: anywhere; text-align: center;
+  }
+  .nav-btn span { display: block; font-size: 18px; margin-bottom: 2px; }
+  .nav-btn.active { color: #F7DC9F; border-top-color: var(--gold); background: rgba(255, 255, 255, 0.08); }
+
+  @media (min-width: 900px) {
+    .shell { display: grid; grid-template-columns: 248px minmax(0, 1fr); gap: 22px; align-items: start; padding: 18px 18px 40px; }
+    .sidebar {
+      display: flex; flex-direction: column; gap: 6px;
+      position: sticky; top: 82px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 14px 10px;
+      box-shadow: 0 4px 16px rgba(94, 31, 50, 0.08);
+    }
+    .side-btn {
+      display: flex; align-items: center; gap: 10px; width: 100%;
+      border: 0; border-radius: 12px; background: transparent; color: var(--ink);
+      padding: 12px 12px; text-align: left; cursor: pointer;
+      font: 700 15px/1.25 system-ui, sans-serif;
+    }
+    .side-btn:hover { background: var(--tint); }
+    .side-btn.active { background: #5E1F32; color: #F7DC9F; }
+    body[data-dark="true"] .side-btn.active { background: #4A1928; color: #F7DC9F; }
+    .bnav { display: none; }
+    main { padding: 0 0 40px; max-width: none; }
+  }
+
+  .hero {
+    background: linear-gradient(155deg, #5E1F32 0%, #7E2640 58%, #4A1525 100%);
+    color: #FCF8F3; border-radius: 22px; padding: 24px 18px 22px;
+    text-align: center; border: 2px solid var(--gold);
+    box-shadow: 0 10px 26px rgba(94, 31, 50, 0.22);
+    position: relative; overflow: hidden;
+  }
+  .hero-art { width: 92px; height: 92px; margin: 0 auto 10px; display: block; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.32)); }
+  .eyebrow {
+    display: inline-block; font: 700 12px/1.3 system-ui, sans-serif;
+    letter-spacing: .09em; text-transform: uppercase; color: #F7DC9F;
+    margin-bottom: 6px;
+  }
+  .hero h1 { margin: 0; font-size: 1.52em; line-height: 1.22; color: #FFFFFF; }
+  .hero p { margin: 10px auto 0; max-width: 540px; font-style: italic; color: #F5E6EA; font-size: .96em; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--r); padding: 18px 16px;
+    box-shadow: 0 3px 12px rgba(94, 31, 50, 0.06);
+  }
+  .card-virada {
+    background: linear-gradient(180deg, var(--ruby-soft), var(--surface));
+    border: 2px solid var(--ruby);
+  }
+  .card-feature {
+    border: 2px solid var(--gold);
+    background: linear-gradient(180deg, var(--surface), var(--tint));
+  }
+  .card-install {
+    display: flex; flex-direction: column; gap: 10px;
+    background: var(--tint); border: 1.5px solid var(--gold);
+  }
+
+  .badge {
+    display: inline-block; background: #9E2B48; color: #FFF;
+    font: 700 12px/1.3 system-ui, sans-serif; letter-spacing: .05em;
+    text-transform: uppercase; padding: 5px 11px; border-radius: 999px;
+    margin-bottom: 8px;
+  }
+  .badge-ok { background: var(--ok); color: #FFF; }
+  body[data-dark="true"] .badge-ok { color: #0E1F16; }
+
+  .kicker { font: 700 .76em/1.3 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ruby); }
+  h1 { font-size: 1.38em; line-height: 1.25; margin: .25em 0; color: var(--primary); }
+  h2 { font-size: 1.15em; line-height: 1.28; margin: 0 0 .42em; color: var(--primary); }
+  h3 { font-size: 1.02em; line-height: 1.3; margin: 0 0 .35em; color: var(--gold-dark); }
+  .muted { color: var(--muted); }
+  .small { font-size: .86em; }
+  .center { text-align: center; }
+
+  .prog { margin: 12px 0 14px; }
+  .prog-top { display: flex; justify-content: space-between; gap: 8px; font: 700 .84em/1.3 system-ui, sans-serif; color: var(--primary); }
+  .prog-bar { height: 13px; border-radius: 999px; background: var(--border); overflow: hidden; margin-top: 6px; }
+  .prog-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--ruby), var(--gold)); transition: width .35s ease; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    width: 100%; min-height: 54px; border: 0; border-radius: 14px;
+    padding: 12px 16px; font: 700 .95em/1.25 system-ui, sans-serif;
+    cursor: pointer; text-align: center; text-decoration: none;
+  }
+  .btn-gold { background: linear-gradient(180deg, #DCAC54, #B8862D); color: #241309; box-shadow: 0 4px 12px rgba(200, 155, 73, 0.35); }
+  .btn-ruby { background: #9E2B48; color: #FFF; }
+  .btn-primary { background: #5E1F32; color: #FCF8F3; border: 1px solid var(--gold); }
+  .btn-ok { background: var(--ok); color: #FFF; }
+  body[data-dark="true"] .btn-ok { color: #0E1F16; }
+  .btn-ghost { background: transparent; color: var(--primary); border: 2px solid var(--border); }
+  .btn-sm { min-height: 44px; width: auto; padding: 8px 13px; font-size: .84em; }
+  .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+
+  .explore-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .explore-card {
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    text-align: left; background: var(--surface); border: 1.5px solid var(--border);
+    border-radius: 16px; padding: 15px 14px; cursor: pointer; color: var(--ink);
+    box-shadow: 0 2px 8px rgba(94, 31, 50, 0.05);
+  }
+  .explore-card:hover { border-color: var(--gold); }
+  .explore-card b { display: block; font-size: .98em; color: var(--primary); margin-bottom: 4px; }
+  .explore-card p { margin: 0; font-size: .84em; color: var(--muted); line-height: 1.4; }
+  .explore-link { font: 700 .8em/1.2 system-ui, sans-serif; color: var(--ruby); }
+
+  .snow-strip {
+    display: grid; grid-template-columns: repeat(9, 1fr); gap: 6px;
+    background: linear-gradient(180deg, var(--tint), var(--surface));
+    border: 1px solid var(--border); border-radius: 14px; padding: 10px 8px;
+    margin: 10px 0 14px; text-align: center;
+  }
+  .snow-dot {
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    font: 700 11px system-ui, sans-serif; color: var(--muted);
+  }
+  .snow-dot i { font-style: normal; font-size: 19px; line-height: 1.1; }
+  .snow-dot.on { color: var(--ruby); }
+
+  .nights { display: flex; flex-direction: column; gap: 10px; }
+  .night-btn {
+    display: flex; gap: 12px; align-items: center; width: 100%; text-align: left;
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px;
+    padding: 13px 12px; cursor: pointer; color: var(--ink); min-height: 70px;
+  }
+  .night-btn.cur { border: 2px solid var(--gold); background: var(--tint); }
+  .night-btn.on { border-color: var(--ok); }
+  .night-n {
+    flex: none; width: 46px; height: 46px; border-radius: 13px;
+    background: #5E1F32; color: #F7DC9F; display: grid; place-items: center;
+    font: 700 19px system-ui, sans-serif;
+  }
+  .night-btn.on .night-n { background: var(--ok); color: #FFF; }
+  body[data-dark="true"] .night-btn.on .night-n { color: #0E1F16; }
+  .night-t { min-width: 0; flex: 1; }
+  .night-t b { display: block; font-size: .95em; line-height: 1.3; color: var(--primary); }
+  .night-t small { display: block; color: var(--muted); font: 600 .76em/1.35 system-ui, sans-serif; margin-top: 3px; }
+
+  .prep-box {
+    background: var(--tint); border: 1px solid var(--border);
+    border-radius: 14px; padding: 13px 14px; margin: 12px 0;
+  }
+  .prep-box b { display: block; font: 700 .78em system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; color: var(--ruby); margin-bottom: 4px; }
+  .verse {
+    border-left: 5px solid var(--gold); background: var(--ruby-soft);
+    padding: 12px 14px; border-radius: 0 12px 12px 0; font-style: italic; margin: 14px 0;
+  }
+  .verse cite { display: block; font: 700 .8em system-ui, sans-serif; font-style: normal; margin-top: 6px; color: var(--ruby); }
+  .priest { display: flex; gap: 12px; align-items: flex-start; margin: 14px 0; }
+  .priest img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 18%; border: 2px solid var(--gold); flex: none; }
+  .priest p { margin: 0; }
+  .prayer {
+    border: 2px solid var(--gold); border-radius: 16px; padding: 16px 14px;
+    margin: 14px 0; background: var(--bg);
+  }
+  .prayer-h { font: 700 .78em system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; color: var(--gold-dark); margin-bottom: 8px; }
+  .prayer p { margin: 0 0 10px; }
+  .prayer p:last-child { margin-bottom: 0; }
+
+  .contas { display: flex; flex-direction: column; gap: 8px; margin: 12px 0 16px; }
+  .conta {
+    display: flex; gap: 10px; align-items: center; text-align: left; width: 100%;
+    min-height: 58px; border: 2px solid var(--border); background: var(--surface);
+    color: var(--ink); border-radius: 14px; padding: 10px 12px; cursor: pointer;
+    font-size: .92em;
+  }
+  .conta.on { border-color: var(--ok); background: var(--ok-bg); }
+  .conta-n {
+    flex: none; width: 34px; height: 34px; border-radius: 50%;
+    background: var(--gold); color: #241309; display: grid; place-items: center;
+    font: 700 15px system-ui, sans-serif;
+  }
+  .conta.on .conta-n { background: var(--ok); color: #FFF; }
+  body[data-dark="true"] .conta.on .conta-n { color: #0E1F16; }
+
+  .done-box {
+    background: var(--ok-bg); color: var(--ok); border: 2px solid var(--ok);
+    border-radius: 16px; padding: 16px 14px; text-align: center; font-weight: 700; margin-top: 12px;
+  }
+
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-weight: 700; margin-bottom: 6px; color: var(--primary); font-size: .92em; }
+  .field input, .field textarea, .field select {
+    width: 100%; min-height: 50px; border: 2px solid var(--border);
+    border-radius: 12px; padding: 10px 12px; background: var(--bg); color: var(--ink);
+  }
+  .field textarea { min-height: 92px; resize: vertical; }
+  .field input:focus, .field textarea:focus, .field select:focus { outline: 3px solid rgba(200, 155, 73, 0.35); border-color: var(--gold); }
+
+  .seals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+  .seal { border: 2px dashed var(--border); border-radius: 14px; padding: 12px 10px; text-align: center; background: var(--bg); }
+  .seal.on { border: 2px solid var(--gold); background: var(--ruby-soft); }
+  .seal-i { font-size: 1.75em; line-height: 1.2; }
+  .seal-n { font-weight: 700; font-size: .88em; color: var(--primary); margin-top: 4px; }
+  .seal-d { font: 600 .73em/1.35 system-ui, sans-serif; color: var(--muted); margin-top: 4px; }
+
+  .story-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+  .story-item { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 12px; }
+  .story-num { flex: none; width: 32px; height: 32px; border-radius: 50%; background: #5E1F32; color: #F7DC9F; display: grid; place-items: center; font: 700 15px system-ui, sans-serif; }
+  .story-item b { display: block; color: var(--primary); font-size: .94em; margin-bottom: 2px; }
+  .story-item p { margin: 0; font-size: .88em; color: var(--muted); }
+
+  .list { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .item {
+    border: 1.5px solid var(--border); border-radius: 14px; padding: 13px 12px;
+    background: var(--bg); display: flex; flex-direction: column; gap: 8px;
+  }
+  .item.grace { border-color: var(--ok); background: var(--ok-bg); }
+  .item-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .cat-pill { display: inline-block; font: 700 11.5px system-ui, sans-serif; padding: 3px 9px; border-radius: 999px; background: var(--tint); color: var(--primary); border: 1px solid var(--border); }
+  .item-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn-toggle {
+    min-height: 44px; padding: 8px 12px; border-radius: 11px; border: 1.5px solid var(--ruby);
+    background: var(--surface); color: var(--ruby); font: 700 .8em/1.2 system-ui, sans-serif; cursor: pointer;
+  }
+  .item.grace .btn-toggle { border-color: var(--ok); background: var(--ok); color: #FFF; }
+  body[data-dark="true"] .item.grace .btn-toggle { color: #0E1F16; }
+  .btn-del {
+    min-width: 44px; min-height: 44px; border-radius: 11px; border: 1px solid var(--border);
+    background: transparent; color: var(--muted); cursor: pointer; font: 700 14px system-ui, sans-serif;
+  }
+
+  .sos-card { background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px; overflow: hidden; }
+  .sos-card summary {
+    list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 15px 14px; cursor: pointer; font-weight: 700; color: var(--primary); min-height: 58px;
+  }
+  .sos-card summary::-webkit-details-marker { display: none; }
+  .sos-body { padding: 0 14px 16px; border-top: 1px solid var(--border); }
+
+  .step-row { display: flex; gap: 10px; align-items: flex-start; margin: 10px 0; }
+  .step-n { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--ruby); color: #FFF; display: grid; place-items: center; font: 700 14px system-ui, sans-serif; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%);
+    background: #261B1F; color: #FCF8F3; border: 1px solid var(--gold);
+    padding: 10px 16px; border-radius: 999px; font: 700 14px system-ui, sans-serif;
+    z-index: 50; box-shadow: 0 6px 18px rgba(0,0,0,0.3); max-width: 92vw; text-align: center;
+  }
+
+  @media (max-width: 440px) {
+    .explore-grid { grid-template-columns: 1fr; }
+    .btn-row { grid-template-columns: 1fr; }
+    .nav-btn { font-size: 10.5px; }
+  }
+</style>
+</head>
+<body data-dark="false">
+<header class="topbar">
+  <div class="tb-row">
+    <svg class="tb-rose" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="30" fill="#421322" stroke="#C89B49" stroke-width="2.5"/>
+      <path d="M32 16c6 0 11 5 11 11 0 7-5 13-11 15-6-2-11-8-11-15 0-6 5-11 11-11z" fill="#9E2B48"/>
+      <path d="M32 20c4 0 7 3 7 7s-3 8-7 9c-4-1-7-5-7-9s3-7 7-7z" fill="#D95D7A"/>
+      <path d="M32 42v10M32 47c-5-1-8-4-9-7M32 47c5-1 8-4 9-7" stroke="#C89B49" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    </svg>
+    <div class="tb-title">
+      <b>Novena de Santa Rita de Cássia</b>
+      <small id="topStatus">🌹 0 de 9 noites • 0% concluído</small>
+    </div>
+    <div class="tools">
+      <button type="button" class="tool" id="btnFontDown" aria-label="Diminuir letra">A−</button>
+      <button type="button" class="tool" id="btnFontUp" aria-label="Aumentar letra">A+</button>
+      <button type="button" class="tool" id="btnDark" aria-pressed="false" aria-label="Modo Noite">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Menu do portal">
+    <button type="button" class="side-btn" data-route="inicio">🏠 Início</button>
+    <button type="button" class="side-btn" data-route="noites">🌹 9 Noites</button>
+    <button type="button" class="side-btn" data-route="virada">🕯️ Oração da Virada</button>
+    <button type="button" class="side-btn" data-route="jardim">🌷 Jardim das Causas</button>
+    <button type="button" class="side-btn" data-route="diario">📖 Diário de Rosas</button>
+    <button type="button" class="side-btn" data-route="emergencia">🆘 Emergência</button>
+    <button type="button" class="side-btn" data-route="nomes">✨ Meus Nomes</button>
+    <button type="button" class="side-btn" data-route="instalar">📲 Instalar no Celular</button>
+  </aside>
+  <main id="appRoot"></main>
+</div>
+
+<nav class="bnav" aria-label="Navegação principal">
+  <div class="bnav-inner">
+    <button type="button" class="nav-btn" data-route="inicio"><span>🏠</span>Início</button>
+    <button type="button" class="nav-btn" data-route="noites"><span>🌹</span>9 Noites</button>
+    <button type="button" class="nav-btn" data-route="jardim"><span>🕯️</span>Jardim</button>
+    <button type="button" class="nav-btn" data-route="emergencia"><span>🆘</span>Emergência</button>
+    <button type="button" class="nav-btn" data-route="nomes"><span>✨</span>Meus Nomes</button>
+  </div>
+</nav>
+
+<script>
+const PADRE_PHOTO = "data:image/jpeg;base64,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";
+(function () {
+  "use strict";
+  const KEY = "santa_rita_virada_2027_v1";
+  const CLAMOR = "Santa Rita de Cássia, advogada das causas impossíveis, fazei florescer a nossa graça!";
+
+  const SEALS = [
+    { id: "virada", icon: "🕯️", name: "Espinho Entregue", on: "Você rezou a Oração da Rosa da Meia-Noite (31/12)", off: "Reze a Oração da Virada" },
+    { id: "n1", icon: "🌱", name: "Semente na Neve", on: "1ª noite concluída (01/01) — 2027 aberto com fé viva", off: "Conclua a 1ª noite" },
+    { id: "n3", icon: "🌹", name: "Botão de Rosa", on: "3 noites concluídas (03/01) — perseverança que move o Céu", off: "Conclua 3 noites" },
+    { id: "n6", icon: "✨", name: "Aroma de Cássia", on: "6 noites concluídas (06/01) — esperança firme no impossível", off: "Conclua 6 noites" },
+    { id: "n9", icon: "👑", name: "Rosa Florescida", on: "9 noites completas (09/01) — Novena de Santa Rita selada para 2027", off: "Conclua as 9 noites" }
+  ];
+
+  const STORY = [
+    { n: 1, title: "A Esposa Paciente (18 anos de oração)", text: "Casada jovem em Roccaporena, Santa Rita transformou a dureza do lar com doçura e oração perseverante até a conversão do marido." },
+    { n: 2, title: "O Perdão Heroico", text: "Diante da tragédia que levou marido e filhos, pediu a Deus que preservasse os filhos da vingança e tornou-se símbolo de reconciliação em toda a região." },
+    { n: 3, title: "O Espinho de Cristo (15 anos)", text: "Já monja agostiniana em Cássia, recebeu na testa o estigma de um espinho da coroa de Jesus, unindo sua dor à redenção do mundo." },
+    { n: 4, title: "A Rosa e os Dois Figos na Neve (1457)", text: "Em pleno inverno congelado, no leito final, pediu à prima uma rosa e dois figos do antigo jardim — encontrados vivos sob a neve como sinal eterno de que nada é impossível para Deus." }
+  ];
+
+  const VIRADA = {
+    title: "Oração da Rosa da Meia-Noite",
+    subtitle: "Para rezar na noite de 31 de dezembro, antes ou na hora da virada para 2027",
+    prep: "Respire devagar, encontre dois minutos de silêncio e imagine-se colocando o maior peso de 2026 dentro de uma rosa entregue nas mãos de Santa Rita.",
+    verse: "“Eis que faço novas todas as coisas.”",
+    cite: "Apocalipse 21,5",
+    paragraphs: [
+      "Senhor Jesus, dono do tempo e da eternidade, nesta última noite de dois mil e vinte e seis eu, {{nome}}, me aproximo de Vós pela intercessão fiel de Santa Rita de Cássia, trazendo comigo {{familia}}{{causa}}.",
+      "Vós conheceis cada espinho que machucou a minha alma durante este ano que termina, cada lágrima enxugada em segredo e cada espera que parecia não ter fim. Antes que o relógio abra o novo ano de dois mil e vinte e sete, eu não quero mais carregar sozinho(a) aquilo que só o Vosso poder pode transformar.",
+      "Santa Rita, vós que vistes uma rosa vermelha desabrochar no meio da neve congelada, recebei hoje a minha causa impossível e apresentai-a ao Coração de Jesus. Que a meia-noite de hoje marque o fim do inverno na minha história e o começo de um tempo novo de graça, cura e paz. Amém!"
+    ]
+  };
+
+  const NIGHTS = [
+    {
+      day: 1, date: "01/01/2027", title: "A Rosa que Brota Onde Tudo Parecia Seco",
+      prep: "Acolha o primeiro dia de 2027 com calma. Deixe de lado o desânimo de ontem e abra o coração para o Deus do impossível.",
+      verse: "“Para Deus nada é impossível.”", cite: "Lucas 1,37",
+      refl: "No primeiro dia do ano novo, muita gente começa cheia de medo de repetir as dores do ano anterior. Mas Santa Rita nos lembra o milagre da rosa no meio do gelo: Deus não precisa esperar o cenário ficar fácil para começar a agir. Hoje, no Dia 1 de 2027, plantamos a primeira semente desta novena diante do trono da graça.",
+      prayer: [
+        "Santa Rita de Cássia, advogada das causas impossíveis e desesperadas, nesta primeira noite do ano novo eu, {{nome}}, coloco diante de vós a vida de {{familia}}{{causa}}.",
+        "Assim como Deus fez brotar uma rosa viva sob a neve de Cássia, fazei brotar hoje uma nova esperança no meu coração. Levai ao Senhor Jesus este pedido que ultrapassa as minhas forças e inaugurai em dois mil e vinte e sete um tempo de respostas concretas no meu lar. Amém."
+      ]
+    },
+    {
+      day: 2, date: "02/01/2027", title: "Oração Perseverante que Quebra Durezas Antigas",
+      prep: "Lembre-se de alguém ou de uma situação que parece endurecida há muito tempo, e entregue sem raiva nas mãos de Deus.",
+      verse: "“Pedi e vos será dado; buscai e achareis; batei e vos será aberto.”", cite: "Mateus 7,7",
+      refl: "Santa Rita rezou dezoito anos pela conversão do próprio esposo sem responder ao mal com mal. Ela nos ensina que o amor perseverante e a oração constante alcançam lugares onde a discussão e a briga nunca conseguem entrar. Hoje entregamos tudo o que parece teimoso ou fechado há anos na nossa história.",
+      prayer: [
+        "Gloriosa Santa Rita, modelo de paciência e firmeza na fé, nesta segunda noite eu, {{nome}}, recorro à vossa intercessão por {{familia}}{{causa}}.",
+        "Alcançai do Senhor o dom de abrandar corações endurecidos, derrubar resistências antigas e desfazer bloqueios que se arrastaram por tanto tempo. Ensinai-me a não desanimar antes da hora do milagre. Amém."
+      ]
+    },
+    {
+      day: 3, date: "03/01/2027", title: "Entregar o Espinho da Dor ao Coração de Cristo",
+      prep: "Coloque a mão sobre o peito por um instante e apresente a Jesus a dor mais funda que você guardou em silêncio.",
+      verse: "“Vinde a mim todos os que estais cansados e sobrecarregados, e eu vos aliviarei.”", cite: "Mateus 11,28",
+      refl: "Durante quinze anos Santa Rita carregou na testa o sinal de um espinho de Cristo. Ela não desprezou a dor, mas uniu sua dor a Jesus e transformou sofrimento em fonte de milagres para milhares de pessoas. Hoje, na terceira noite, você não precisa esconder sua ferida: entregue-a para que Jesus a toque e comece a cicatrizar.",
+      prayer: [
+        "Santa Rita do santo espinho, vós que sentistes na própria carne o peso da provação, olhai hoje com ternura para mim, {{nome}}, e para {{familia}}{{causa}}.",
+        "Apresentai a Jesus cada lágrima que derramei em segredo e pedi-Lhe que transforme este espinho em testemunho de cura, alívio e vitória ainda neste ano de dois mil e vinte e sete. Amém."
+      ]
+    },
+    {
+      day: 4, date: "04/01/2027", title: "Luz Onde os Olhos Humanos Não Veem Saída",
+      prep: "Agradeça pela luz da fé mesmo antes de enxergar o caminho inteiro à frente.",
+      verse: "“O Senhor é a minha luz e a minha salvação; de quem terei medo?”", cite: "Salmo 27,1",
+      refl: "Na canonização de Santa Rita, a Igreja reconheceu a cura extraordinária da jovem Elisabeta, que recuperou a visão quando os médicos já não viam esperança. Hoje pedimos a luz de Deus tanto para a saúde dos nossos olhos e do nosso corpo quanto para enxergarmos a saída que Deus está preparando para a nossa causa.",
+      prayer: [
+        "Santa Rita, cheia de luz divina, nesta quarta noite eu, {{nome}}, clamo pela vossa poderosa ajuda sobre {{familia}}{{causa}}.",
+        "Iluminai a minha mente, os médicos, as decisões e as pessoas envolvidas na minha causa. Onde os olhos humanos só enxergam escuridão e demora, fazei resplandecer a luz serena da resposta de Deus. Amém."
+      ]
+    },
+    {
+      day: 5, date: "05/01/2027", title: "Perdão que Liberta a Casa e Destrava a Graça",
+      prep: "Respire fundo e entregue a Deus qualquer mágoa antiga que ainda tira sua paz interior.",
+      verse: "“Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus.”", cite: "Mateus 5,9",
+      refl: "Mesmo diante da pior injustiça contra sua família, Santa Rita escolheu perdoar e se tornou pacificadora de toda a sua cidade. O rancor trava o coração; o perdão entrega a justiça nas mãos de Deus e libera o lar para viver em paz. Na metade da nossa novena, pedimos a paz profunda de Cássia para a nossa família.",
+      prayer: [
+        "Santa Rita, pacificadora dos lares feridos, nesta quinta noite eu, {{nome}}, coloco sob a vossa bênção a paz interior e os laços de {{familia}}{{causa}}.",
+        "Curai todo ressentimento antigo, afastai o espírito de contenda e devolvei o diálogo, o respeito e a ternura para dentro da nossa casa. Que a paz de Cristo governe o nosso ano novo. Amém."
+      ]
+    },
+    {
+      day: 6, date: "06/01/2027", title: "A Estrela da Epifania e as Portas Inesperadas",
+      prep: "No Dia de Reis, peça que Deus conduza respostas boas até a porta da sua casa.",
+      verse: "“Ao verem a estrela, alegraram-se com grandíssima alegria.”", cite: "Mateus 2,10",
+      refl: "Hoje é o Dia de Reis! Os Magos atravessaram um longo caminho guiados por uma estrela e encontraram o Menino Jesus. Assim também na nossa novena: Deus guia circunstâncias, pessoas e soluções de onde menos esperamos para trazer alegria verdadeira à nossa porta.",
+      prayer: [
+        "Gloriosa Santa Rita de Cássia, neste dia abençoado de seis de janeiro eu, {{nome}}, uno a minha súplica à vossa por {{familia}}{{causa}}.",
+        "Conduzi boas notícias, soluções inesperadas e sinais concretos de providência até a porta da minha casa. Que a estrela de Cristo brilhe sobre cada caminho que precisamos trilhar em dois mil e vinte e sete. Amém."
+      ]
+    },
+    {
+      day: 7, date: "07/01/2027", title: "Firmeza Contra o Medo e a Ansiedade do Futuro",
+      prep: "Solte os ombros e entregue ao Senhor toda preocupação com o que ainda não aconteceu.",
+      verse: "“Não tenhas medo, porque eu estou contigo.”", cite: "Isaías 41,10",
+      refl: "Um dos maiores ladrões da fé é a ansiedade que antecipa tragédias. Na sétima noite, Santa Rita nos convida a descansar no colo de Deus. Quem caminha sete noites seguidas em oração já não está entregue ao medo: está debaixo do cuidado de um Pai fiel.",
+      prayer: [
+        "Santa Rita, amparo dos corações aflitos, nesta sétima noite eu, {{nome}}, entrego a vós toda ansiedade, medo e inquietação de {{familia}}{{causa}}.",
+        "Acalmai os meus pensamentos, guardai o meu sono e renovai a minha coragem. Dai-me a certeza serena de que Jesus já está operando em silêncio a favor do meu pedido. Amém."
+      ]
+    },
+    {
+      day: 8, date: "08/01/2027", title: "Os Dois Figos Maduros — Tempo de Colher",
+      prep: "Agradeça pela fé pela colheita que Deus já está amadurecendo na sua vida.",
+      verse: "“Os que semeiam entre lágrimas, recolherão com alegria.”", cite: "Salmo 126,5",
+      refl: "No jardim congelado de Cássia, não brotou apenas uma rosa: brotaram também dois figos maduros, fruto doce fora de estação. Deus não traz apenas consolo na alma, Ele traz frutos reais na vida prática! Na penúltima noite, preparamos o coração para colher os frutos da nossa perseverança.",
+      prayer: [
+        "Santa Rita das graças inesperadas, nesta oitava noite eu, {{nome}}, elevo o meu coração agradecido por {{familia}}{{causa}}.",
+        "Fazei amadurecer no tempo certo de Deus os frutos de cura, paz, reconciliação e justiça que tanto pedimos. Que aquilo que foi semeado em lágrimas durante dois mil e vinte e seis seja colhido em alegria em dois mil e vinte e sete. Amém."
+      ]
+    },
+    {
+      day: 9, date: "09/01/2027", title: "A Rosa Florescida e a Consagração de 2027",
+      prep: "Com gratidão no peito, celebre os nove dias de fidelidade e sele sua causa nas mãos de Jesus.",
+      verse: "“Tudo é possível àquele que crê.”", cite: "Marcos 9,23",
+      refl: "Você chegou à nona noite! Nove rosas desabrocharam sobre o inverno nesta caminhada. A partir de hoje, caminhe de cabeça erguida, vigiando os sinais de Deus e voltando ao seu Jardim das Causas sempre que quiser agradecer ou entregar uma nova intenção. Santa Rita nunca abandona quem confia em sua intercessão.",
+      prayer: [
+        "Santa Rita de Cássia, querida advogada das causas impossíveis, nesta nona e última noite eu, {{nome}}, agradeço pela força que me destes para completar esta novena e selo sob a vossa proteção a vida de {{familia}}{{causa}}.",
+        "Colocai sobre a nossa causa o selo definitivo da paz de Cristo. Guardai a nossa casa durante todos os meses de dois mil e vinte e sete, e quando a graça se manifestar plenamente, fazei-me lembrar de dar glória a Deus com um coração grato. Santa Rita de Cássia, rogai por nós! Amém."
+      ]
+    }
+  ];
+
+  const EMERGENCIES = [
+    {
+      title: "Quando Chega uma Notícia Difícil",
+      text: "Santa Rita de Cássia, amparo imediato na hora do susto, eu, {{nome}}, corro para vós agora diante desta notícia que abalou o meu chão. Sustenta o meu coração, guarda {{familia}} na paz de Jesus e coloca a mão de Deus sobre esta situação antes que o medo me domine. Amém."
+    },
+    {
+      title: "Para a Madrugada de Aflição e Insônia",
+      text: "Senhor Jesus, pela intercessão terna de Santa Rita, eu, {{nome}}, entrego a Vós os pensamentos que não me deixam dormir nesta madrugada. Envolvei {{familia}} com a Vossa paz, acalmai o meu peito e concedei-me um sono restaurador debaixo das Vossas asas. Amém."
+    },
+    {
+      title: "Pela União de um Lar Ferido ou Após uma Discussão",
+      text: "Santa Rita, pacificadora das famílias, entrai agora em nossa casa e apagai toda palavra áspera e toda mágoa que machucou {{nome}} e {{familia}}. Derramai mansidão, humildade e o perfume do perdão de Cristo sobre cada cômodo deste lar. Amém."
+    }
+  ];
+
+  const DEFAULT = {
+    nome: "",
+    familia: "",
+    causa: "",
+    viradaDone: false,
+    completed: [],
+    beads: {},
+    intentions: {},
+    causes: [],
+    diary: [],
+    fontSize: 18,
+    dark: false
+  };
+
+  function load() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (raw && typeof raw === "object") return Object.assign({}, DEFAULT, raw);
+    } catch (_) {}
+    return Object.assign({}, DEFAULT);
+  }
+  let state = load();
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) {}
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function fillText(tpl) {
+    const nome = (state.nome || "").trim() || "alma querida";
+    const familia = (state.familia || "").trim() || "toda a minha família";
+    const c = (state.causa || "").trim();
+    const causa = c ? ` — apresentando diante do Senhor esta causa impossível que me pesa no peito: “${c}”` : "";
+    return tpl.replace(/\{\{nome\}\}/g, nome).replace(/\{\{familia\}\}/g, familia).replace(/\{\{causa\}\}/g, causa);
+  }
+
+  function nextDay() {
+    for (let d = 1; d <= 9; d++) {
+      if (!state.completed.includes(d)) return d;
+    }
+    return 9;
+  }
+
+  function pct() {
+    return Math.round((state.completed.length / 9) * 100);
+  }
+
+  function unlockedSeals() {
+    const n = state.completed.length;
+    return {
+      virada: !!state.viradaDone,
+      n1: n >= 1,
+      n3: n >= 3,
+      n6: n >= 6,
+      n9: n >= 9
+    };
+  }
+
+  function toast(msg) {
+    const old = document.querySelector(".toast");
+    if (old) old.remove();
+    const el = document.createElement("div");
+    el.className = "toast";
+    el.textContent = msg;
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 2600);
+  }
+
+  let lastActionAt = 0;
+  function guardTap() {
+    const now = Date.now();
+    if (now - lastActionAt < 450) return false;
+    lastActionAt = now;
+    return true;
+  }
+
+  function applyPrefs() {
+    const fs = Math.min(26, Math.max(16, Number(state.fontSize) || 18));
+    state.fontSize = fs;
+    document.documentElement.style.setProperty("--fs", fs + "px");
+    document.body.dataset.dark = state.dark ? "true" : "false";
+    const down = document.getElementById("btnFontDown");
+    const up = document.getElementById("btnFontUp");
+    const dk = document.getElementById("btnDark");
+    down.disabled = fs <= 16;
+    up.disabled = fs >= 26;
+    dk.setAttribute("aria-pressed", state.dark ? "true" : "false");
+    document.getElementById("topStatus").textContent = `🌹 ${state.completed.length} de 9 noites • ${pct()}% concluído`;
+  }
+
+  document.getElementById("btnFontDown").addEventListener("click", () => {
+    state.fontSize = Math.max(16, (state.fontSize || 18) - 2);
+    save(); applyPrefs();
+  });
+  document.getElementById("btnFontUp").addEventListener("click", () => {
+    state.fontSize = Math.min(26, (state.fontSize || 18) + 2);
+    save(); applyPrefs();
+  });
+  document.getElementById("btnDark").addEventListener("click", () => {
+    state.dark = !state.dark;
+    save(); applyPrefs();
+  });
+
+  function go(route) {
+    location.hash = "#/" + route;
+  }
+
+  function parseRoute() {
+    const h = (location.hash || "#/inicio").replace(/^#\/?/, "");
+    return h || "inicio";
+  }
+
+  function markNav(route) {
+    const base = route.startsWith("noite/") ? "noites" : route;
+    document.querySelectorAll("[data-route]").forEach(btn => {
+      const r = btn.getAttribute("data-route");
+      const active = r === base || (base === "diario" && r === "jardim") || (base === "virada" && r === "inicio" && btn.classList.contains("nav-btn"));
+      btn.classList.toggle("active", active);
+    });
+  }
+
+  function renderHome() {
+    const done = state.completed.length;
+    const p = pct();
+    const nd = nextDay();
+    const seals = unlockedSeals();
+    const hasName = !!(state.nome || "").trim();
+
+    return `
+      <section class="hero">
+        <svg class="hero-art" viewBox="0 0 96 96" aria-hidden="true">
+          <circle cx="48" cy="48" r="44" fill="rgba(255,255,255,0.08)" stroke="#C89B49" stroke-width="2"/>
+          <ellipse cx="48" cy="74" rx="28" ry="8" fill="rgba(255,255,255,0.82)"/>
+          <path d="M48 56v18M48 63c-7-1-12-5-14-9M48 63c7-1 12-5 14-9" stroke="#C89B49" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+          <path d="M48 20c9 0 16 7 16 16 0 10-7 18-16 21-9-3-16-11-16-21 0-9 7-16 16-16z" fill="#9E2B48" stroke="#F7DC9F" stroke-width="1.5"/>
+          <path d="M48 26c5.5 0 10 4.5 10 10 0 6-4.5 11-10 13-5.5-2-10-7-10-13 0-5.5 4.5-10 10-10z" fill="#D95D7A"/>
+          <circle cx="24" cy="26" r="2.2" fill="#FFF"/><circle cx="74" cy="30" r="2" fill="#FFF"/><circle cx="68" cy="18" r="1.6" fill="#F7DC9F"/>
+        </svg>
+        <div class="eyebrow">✦ SEU PORTAL DE ORAÇÃO COM SANTA RITA ✦</div>
+        <h1>Novena das Causas Impossíveis</h1>
+        <p>A Oração da Rosa da Meia-Noite e 9 noites de fé para ver sua graça florescer em 2027.</p>
+      </section>
+
+      ${!hasName ? `
+      <section class="card" style="border-left:5px solid var(--gold);">
+        <h2>✨ Personalize as orações com seus nomes</h2>
+        <p class="muted small" style="margin:0 0 12px;">Coloque seu nome, sua família e sua causa impossível para aparecerem escritos dentro de cada noite.</p>
+        <button type="button" class="btn btn-primary btn-sm" data-go="nomes">Colocar meus nomes →</button>
+      </section>` : ""}
+
+      <section class="card card-virada">
+        <span class="badge ${state.viradaDone ? "badge-ok" : ""}">${state.viradaDone ? "✓ CONCLUÍDA · VIRADA 31/12" : "LIBERADO HOJE · VIRADA 31/12"}</span>
+        <h2>🌹 Oração da Rosa da Meia-Noite</h2>
+        <p class="muted" style="margin:0 0 14px;">Para rezar ainda hoje à noite (31/12), entregando o espinho de 2026 antes de 2027 começar.</p>
+        <button type="button" class="btn btn-ruby" data-go="virada">Abrir Oração da Virada →</button>
+      </section>
+
+      <section class="card card-feature">
+        <div class="kicker">Seu caminho de fé para 2027</div>
+        <h2>Trilha das 9 Rosas no Inverno</h2>
+        <p class="muted" style="margin:0 0 8px;">Cada noite traz preparação espiritual, Palavra Bíblica, reflexão do Padre Gabriel, oração personalizada com seus nomes e espaço para sua intenção.</p>
+        <div class="snow-strip" aria-label="Progresso das 9 Rosas na Neve">
+          ${NIGHTS.map(n => {
+            const on = state.completed.includes(n.day);
+            return `<div class="snow-dot ${on ? "on" : ""}"><i>${on ? "🌹" : "❄️"}</i><span>${n.day}</span></div>`;
+          }).join("")}
+        </div>
+        <div class="prog">
+          <div class="prog-top"><span>Noite ${done} de 9</span><span>${p}% concluído</span></div>
+          <div class="prog-bar"><span style="width:${p}%"></span></div>
+        </div>
+        <button type="button" class="btn btn-gold" data-go="noite/${nd}">${done > 0 ? "▶ Continuar minha jornada" : "▶ Começar minha jornada"}</button>
+      </section>
+
+      <section class="card card-install">
+        <div>
+          <h2>📲 Coloque este portal na tela do seu celular</h2>
+          <p class="muted small" style="margin:0;">Abra suas orações com um toque só, igual a um aplicativo.</p>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" data-go="instalar">Ver passo a passo →</button>
+      </section>
+
+      <section>
+        <h2 style="margin-bottom:10px;">Explore seu portal</h2>
+        <div class="explore-grid">
+          <button type="button" class="explore-card" data-go="noites">
+            <div><b>🌹 As 9 Noites</b><p>Abra cada noite e veja uma rosa desabrochar na neve.</p></div>
+            <span class="explore-link">Acessar noites →</span>
+          </button>
+          <button type="button" class="explore-card" data-go="jardim">
+            <div><b>🕯️ Jardim das Causas</b><p>Registre suas causas impossíveis e marque cada graça alcançada.</p></div>
+            <span class="explore-link">Abrir jardim →</span>
+          </button>
+          <button type="button" class="explore-card" data-go="diario">
+            <div><b>📖 Meu Diário de Rosas</b><p>Guarde reflexões, sinais de paz e agradecimentos em 2027.</p></div>
+            <span class="explore-link">Abrir diário →</span>
+          </button>
+          <button type="button" class="explore-card" data-go="emergencia">
+            <div><b>🆘 Orações de Emergência</b><p>Preces prontas para notícia difícil, madrugada aflita e paz no lar.</p></div>
+            <span class="explore-link">Rezar agora →</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="kicker">Seus Bônus e Selos</div>
+        <h2>Os 5 Selos de Santa Rita</h2>
+        <div class="seals">
+          ${SEALS.map(s => {
+            const on = seals[s.id];
+            return `<div class="seal ${on ? "on" : ""}">
+              <div class="seal-i">${on ? s.icon : "🔒"}</div>
+              <div class="seal-n">${s.name}</div>
+              <div class="seal-d">${on ? s.on : s.off}</div>
+            </div>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="kicker">Bônus Digital · História em 4 Marcos</div>
+        <h2>A Rosa que Floresceu no Inverno (Cássia, 1457)</h2>
+        <div class="story-list">
+          ${STORY.map(st => `
+            <div class="story-item">
+              <div class="story-num">${st.n}</div>
+              <div><b>${st.title}</b><p>${st.text}</p></div>
+            </div>
+          `).join("")}
+        </div>
+      </section>
+    `;
+  }
+
+  function renderNights() {
+    const nd = nextDay();
+    const p = pct();
+    return `
+      <section class="card">
+        <div class="kicker">01/01/2027 a 09/01/2027</div>
+        <h1>Trilha das 9 Rosas no Inverno</h1>
+        <p class="muted" style="margin:0 0 10px;">A cada noite concluída, uma rosa vermelha desabrocha sobre a neve no seu portal.</p>
+        <div class="snow-strip">
+          ${NIGHTS.map(n => {
+            const on = state.completed.includes(n.day);
+            return `<div class="snow-dot ${on ? "on" : ""}"><i>${on ? "🌹" : "❄️"}</i><span>N${n.day}</span></div>`;
+          }).join("")}
+        </div>
+        <div class="prog">
+          <div class="prog-top"><span>Noite ${state.completed.length} de 9</span><span>${p}% concluído</span></div>
+          <div class="prog-bar"><span style="width:${p}%"></span></div>
+        </div>
+      </section>
+
+      <section class="nights">
+        <button type="button" class="night-btn ${state.viradaDone ? "on" : ""}" data-go="virada">
+          <div class="night-n">${state.viradaDone ? "✓" : "🕯️"}</div>
+          <div class="night-t">
+            <b>Bônus 31/12 · Oração da Rosa da Meia-Noite</b>
+            <small>${state.viradaDone ? "Concluída • Selo Espinho Entregue liberado" : "Liberada hoje para a virada de 2026 para 2027"}</small>
+          </div>
+        </button>
+        ${NIGHTS.map(n => {
+          const on = state.completed.includes(n.day);
+          const cur = !on && n.day === nd;
+          return `
+            <button type="button" class="night-btn ${on ? "on" : ""} ${cur ? "cur" : ""}" data-go="noite/${n.day}">
+              <div class="night-n">${on ? "🌹" : n.day}</div>
+              <div class="night-t">
+                <b>Noite ${n.day} — ${n.title}</b>
+                <small>${n.date} • ${on ? "Concluída — rosa desabrochada" : cur ? "Próxima noite da sua trilha" : "Toque para abrir"}</small>
+              </div>
+            </button>
+          `;
+        }).join("")}
+      </section>
+    `;
+  }
+
+  function renderVirada() {
+    const done = !!state.viradaDone;
+    return `
+      <section class="card">
+        <span class="badge ${done ? "badge-ok" : ""}">${done ? "✓ CONCLUÍDA · SELO ESPINHO ENTREGUE" : "BÔNUS IMEDIATO · 31/12/2026"}</span>
+        <h1>🌹 ${VIRADA.title}</h1>
+        <p class="muted" style="margin:0 0 12px;">${VIRADA.subtitle}</p>
+        <div class="prep-box"><b>Preparação espiritual</b>${VIRADA.prep}</div>
+        <blockquote class="verse">${VIRADA.verse}<cite>${VIRADA.cite}</cite></blockquote>
+        <div class="prayer">
+          <div class="prayer-h">Oração Completa Personalizada</div>
+          ${VIRADA.paragraphs.map(p => `<p>${esc(fillText(p))}</p>`).join("")}
+        </div>
+        ${done ? `
+          <div class="done-box">🕯️ Oração da Rosa da Meia-Noite concluída! Selo <b>Espinho Entregue</b> desbloqueado.</div>
+        ` : `
+          <button type="button" class="btn btn-ok" id="btnViradaDone">✓ Concluir Oração da Rosa da Meia-Noite</button>
+        `}
+        <div class="btn-row">
+          <button type="button" class="btn btn-ghost" data-go="inicio">← Voltar ao Início</button>
+          <button type="button" class="btn btn-gold" data-go="noite/1">Ir para a Noite 1 →</button>
+        </div>
+      </section>
+    `;
+  }
+
+  function renderNight(dayNum) {
+    const n = NIGHTS.find(x => x.day === dayNum) || NIGHTS[0];
+    const done = state.completed.includes(n.day);
+    const beads = state.beads[n.day] || [false, false, false];
+    const intent = state.intentions[n.day] || "";
+
+    return `
+      <section class="card">
+        <div class="kicker">Noite ${n.day} de 9 · ${n.date}</div>
+        <h1>${done ? "🌹 " : ""}${n.title}</h1>
+        <div class="prep-box"><b>Preparação espiritual</b>${n.prep}</div>
+        <blockquote class="verse">${n.verse}<cite>${n.cite}</cite></blockquote>
+        <div class="priest">
+          <img src="${PADRE_PHOTO}" alt="Padre Gabriel">
+          <div>
+            <h3>Reflexão do Padre Gabriel</h3>
+            <p>${n.refl}</p>
+          </div>
+        </div>
+        <div class="prayer">
+          <div class="prayer-h">Oração Personalizada da Noite ${n.day}</div>
+          ${n.prayer.map(p => `<p>${esc(fillText(p))}</p>`).join("")}
+        </div>
+
+        <h3>3 Contas do Clamor de Santa Rita</h3>
+        <p class="muted small" style="margin:0 0 8px;">Toque em cada conta enquanto reza com fé:</p>
+        <div class="contas">
+          ${[0, 1, 2].map(i => `
+            <button type="button" class="conta ${beads[i] ? "on" : ""}" data-bead="${i}" data-day="${n.day}">
+              <span class="conta-n">${beads[i] ? "✓" : i + 1}</span>
+              <span>“${CLAMOR}”</span>
+            </button>
+          `).join("")}
+        </div>
+
+        <div class="field">
+          <label for="fIntent">Minha intenção de hoje (salva no seu celular)</label>
+          <textarea id="fIntent" placeholder="Escreva aqui um pedido, nome ou agradecimento desta noite...">${esc(intent)}</textarea>
+        </div>
+
+        ${done ? `
+          <div class="done-box">🌹 Noite ${n.day} concluída! Sua rosa desabrochou na neve.</div>
+        ` : `
+          <button type="button" class="btn btn-ok" id="btnNightDone" data-day="${n.day}">✓ Concluir oração de hoje</button>
+        `}
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="btnShareWpp" data-day="${n.day}">💚 Compartilhar “Amém” no WhatsApp</button>
+          ${n.day < 9
+            ? `<button type="button" class="btn btn-gold" data-go="noite/${n.day + 1}">Próxima Noite (${n.day + 1}) →</button>`
+            : `<button type="button" class="btn btn-gold" data-go="jardim">Ir ao Jardim das Causas →</button>`}
+        </div>
+        <div style="margin-top:10px;">
+          <button type="button" class="btn btn-ghost" data-go="noites">← Ver todas as 9 Noites</button>
+        </div>
+      </section>
+    `;
+  }
+
+  function renderJardim() {
+    const items = state.causes || [];
+    return `
+      <section class="card">
+        <div class="kicker">Suas intenções diante de Santa Rita</div>
+        <h1>🕯️ Jardim das Causas Entregues</h1>
+        <p class="muted" style="margin:0 0 14px;">Registre cada causa impossível e, quando a resposta chegar, toque para marcar como <b>Graça Alcançada</b>.</p>
+        <form id="fCause">
+          <div class="field">
+            <label for="cTitle">Título da Causa</label>
+            <input id="cTitle" required placeholder="Ex.: Cura do meu esposo, paz na casa, destravamento...">
+          </div>
+          <div class="field">
+            <label for="cCat">Categoria</label>
+            <select id="cCat">
+              <option>Saúde</option>
+              <option>Família</option>
+              <option>Causa/Justiça</option>
+              <option>Finanças</option>
+              <option>Conversão</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cDesc">Detalhes (opcional)</label>
+            <textarea id="cDesc" placeholder="Se desejar, escreva mais detalhes do seu pedido..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-ruby">🌹 Plantar causa no Jardim</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Causas no seu altar (${items.length})</h2>
+        ${items.length === 0 ? `<p class="muted small">Nenhuma causa registrada ainda. Use o formulário acima para colocar sua primeira intenção.</p>` : `
+          <ul class="list">
+            ${items.map(it => `
+              <li class="item ${it.grace ? "grace" : ""}">
+                <div class="item-head">
+                  <div>
+                    <span class="cat-pill">${esc(it.cat)}</span>
+                    <b style="display:block;margin-top:5px;">${it.grace ? "✨" : "🌹"} ${esc(it.title)}</b>
+                    ${it.desc ? `<p class="small muted" style="margin:4px 0 0;">${esc(it.desc)}</p>` : ""}
+                  </div>
+                </div>
+                <div class="item-actions">
+                  <button type="button" class="btn-toggle" data-toggle-cause="${it.id}">
+                    ${it.grace ? "✨ Graça Alcançada! (tocar para voltar)" : "🌹 Em Oração com Santa Rita → Marcar Graça"}
+                  </button>
+                  <button type="button" class="btn-del" data-del-cause="${it.id}" aria-label="Remover causa">✕</button>
+                </div>
+              </li>
+            `).join("")}
+          </ul>
+        `}
+        <div style="margin-top:14px;">
+          <button type="button" class="btn btn-ghost" data-go="diario">📖 Abrir Meu Diário de Rosas →</button>
+        </div>
+      </section>
+    `;
+  }
+
+  function renderDiario() {
+    const items = state.diary || [];
+    const today = new Date().toISOString().slice(0, 10);
+    return `
+      <section class="card">
+        <div class="kicker">Sinais de paz e agradecimentos em 2027</div>
+        <h1>📖 Meu Diário de Rosas</h1>
+        <form id="fDiary">
+          <div class="field">
+            <label for="dDate">Data</label>
+            <input id="dDate" type="date" value="${today}">
+          </div>
+          <div class="field">
+            <label for="dText">Sua anotação de fé</label>
+            <textarea id="dText" required placeholder="Escreva uma reflexão, um sinal de paz ou um agradecimento..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold">Guardar no Diário →</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Registros salvos (${items.length})</h2>
+        ${items.length === 0 ? `<p class="muted small">Seu diário está pronto para receber a primeira anotação de 2027.</p>` : `
+          <ul class="list">
+            ${items.map(it => `
+              <li class="item">
+                <div class="item-head">
+                  <div>
+                    <span class="cat-pill">${esc(it.date)}</span>
+                    <p style="margin:6px 0 0;white-space:pre-line;">${esc(it.text)}</p>
+                  </div>
+                  <button type="button" class="btn-del" data-del-diary="${it.id}" aria-label="Apagar registro">✕</button>
+                </div>
+              </li>
+            `).join("")}
+          </ul>
+        `}
+      </section>
+    `;
+  }
+
+  function renderEmergencia() {
+    return `
+      <section class="card">
+        <div class="kicker">Socorro espiritual imediato</div>
+        <h1>🆘 3 Orações de Emergência com Santa Rita</h1>
+        <p class="muted" style="margin:0;">Toque na situação que você está vivendo agora para abrir a oração personalizada com seus nomes.</p>
+      </section>
+      ${EMERGENCIES.map((em, idx) => `
+        <details class="sos-card" ${idx === 0 ? "open" : ""}>
+          <summary><span>🌹 ${em.title}</span><span>▾</span></summary>
+          <div class="sos-body">
+            <div class="prayer" style="margin-top:12px;">
+              <div class="prayer-h">Reze com fé</div>
+              <p>${esc(fillText(em.text))}</p>
+            </div>
+          </div>
+        </details>
+      `).join("")}
+    `;
+  }
+
+  function renderNomes() {
+    return `
+      <section class="card">
+        <div class="kicker">Personalização do portal</div>
+        <h1>Coloque seus nomes e sua causa impossível no altar de Santa Rita</h1>
+        <p class="muted" style="margin:0 0 14px;">Esses dados ficam salvos somente no seu celular e aparecem escritos dentro da Oração da Virada, das 9 Noites e das Orações de Emergência.</p>
+        <form id="fNames">
+          <div class="field">
+            <label for="fNome">Seu nome</label>
+            <input id="fNome" value="${esc(state.nome)}" placeholder="Ex.: Aparecida">
+          </div>
+          <div class="field">
+            <label for="fFam">Nomes da sua família (opcional)</label>
+            <input id="fFam" value="${esc(state.familia)}" placeholder="Ex.: meu esposo Geraldo, meus filhos e netos">
+          </div>
+          <div class="field">
+            <label for="fCausa">Qual é a sua causa impossível para 2027? (opcional)</label>
+            <textarea id="fCausa" placeholder="Ex.: a cura do meu esposo, a reconciliação da família, o destravamento do processo...">${esc(state.causa)}</textarea>
+          </div>
+          <button type="submit" class="btn btn-gold">Salvar no meu portal →</button>
+        </form>
+      </section>
+    `;
+  }
+
+  function renderInstalar() {
+    return `
+      <section class="card">
+        <div class="kicker">Acesso com 1 toque</div>
+        <h1>📲 Coloque este portal na tela do seu celular</h1>
+        <p class="muted">Você não precisa baixar nada na loja de aplicativos. Siga os 3 passos abaixo para deixar o ícone de Santa Rita na tela inicial:</p>
+
+        <h2 style="margin-top:14px;">No celular Android (Chrome)</h2>
+        <div class="step-row"><div class="step-n">1</div><div>Toque nos <b>três pontinhos (⋮)</b> no canto superior direito do navegador.</div></div>
+        <div class="step-row"><div class="step-n">2</div><div>Escolha <b>“Adicionar à tela inicial”</b> ou <b>“Instalar aplicativo”</b>.</div></div>
+        <div class="step-row"><div class="step-n">3</div><div>Toque em <b>“Adicionar”</b> e pronto: o ícone já aparece na sua tela!</div></div>
+
+        <h2 style="margin-top:18px;">No iPhone (Safari)</h2>
+        <div class="step-row"><div class="step-n">1</div><div>Toque no botão de <b>Compartilhar (quadrado com seta para cima)</b> na barra de baixo.</div></div>
+        <div class="step-row"><div class="step-n">2</div><div>Role para baixo e toque em <b>“Adicionar à Tela de Início”</b>.</div></div>
+        <div class="step-row"><div class="step-n">3</div><div>Toque em <b>“Adicionar”</b> no canto superior direito.</div></div>
+
+        <div style="margin-top:16px;">
+          <button type="button" class="btn btn-primary" data-go="inicio">← Voltar ao Início</button>
+        </div>
+      </section>
+    `;
+  }
+
+  function render() {
+    applyPrefs();
+    const route = parseRoute();
+    markNav(route);
+    const root = document.getElementById("appRoot");
+    if (route === "inicio") root.innerHTML = renderHome();
+    else if (route === "noites") root.innerHTML = renderNights();
+    else if (route === "virada") root.innerHTML = renderVirada();
+    else if (route.startsWith("noite/")) root.innerHTML = renderNight(parseInt(route.split("/")[1], 10) || 1);
+    else if (route === "jardim") root.innerHTML = renderJardim();
+    else if (route === "diario") root.innerHTML = renderDiario();
+    else if (route === "emergencia") root.innerHTML = renderEmergencia();
+    else if (route === "nomes") root.innerHTML = renderNomes();
+    else if (route === "instalar") root.innerHTML = renderInstalar();
+    else root.innerHTML = renderHome();
+
+    bindEvents(route);
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function bindEvents(route) {
+    document.querySelectorAll("[data-go]").forEach(el => {
+      el.addEventListener("click", () => go(el.getAttribute("data-go")));
+    });
+
+    const btnVirada = document.getElementById("btnViradaDone");
+    if (btnVirada) {
+      btnVirada.addEventListener("click", () => {
+        if (!guardTap() || state.viradaDone) return;
+        state.viradaDone = true;
+        save();
+        toast("🕯️ Selo Espinho Entregue desbloqueado!");
+        render();
+      });
+    }
+
+    document.querySelectorAll("[data-bead]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (!guardTap()) return;
+        const d = parseInt(btn.getAttribute("data-day"), 10);
+        const i = parseInt(btn.getAttribute("data-bead"), 10);
+        const cur = state.beads[d] || [false, false, false];
+        cur[i] = !cur[i];
+        state.beads[d] = cur;
+        save();
+        render();
+      });
+    });
+
+    const fIntent = document.getElementById("fIntent");
+    if (fIntent && route.startsWith("noite/")) {
+      const d = parseInt(route.split("/")[1], 10) || 1;
+      fIntent.addEventListener("input", () => {
+        state.intentions[d] = fIntent.value;
+        save();
+      });
+    }
+
+    const btnNight = document.getElementById("btnNightDone");
+    if (btnNight) {
+      btnNight.addEventListener("click", () => {
+        if (!guardTap()) return;
+        const d = parseInt(btnNight.getAttribute("data-day"), 10);
+        if (!state.completed.includes(d)) {
+          state.completed.push(d);
+          state.completed.sort((a, b) => a - b);
+          save();
+          toast(`🌹 Noite ${d} concluída! Uma rosa floresceu na neve.`);
+          render();
+        }
+      });
+    }
+
+    const btnShare = document.getElementById("btnShareWpp");
+    if (btnShare) {
+      btnShare.addEventListener("click", () => {
+        const d = btnShare.getAttribute("data-day");
+        const msg = `🌹 Hoje concluí a Noite ${d} da Novena das Causas Impossíveis com Santa Rita de Cássia para 2027!\n\nSanta Rita de Cássia, advogada das causas impossíveis, fazei florescer a nossa graça! Amém! 🙏✨`;
+        window.open("https://wa.me/?text=" + encodeURIComponent(msg), "_blank", "noopener");
+      });
+    }
+
+    const fNames = document.getElementById("fNames");
+    if (fNames) {
+      fNames.addEventListener("submit", (e) => {
+        e.preventDefault();
+        state.nome = document.getElementById("fNome").value.trim();
+        state.familia = document.getElementById("fFam").value.trim();
+        state.causa = document.getElementById("fCausa").value.trim();
+        save();
+        toast("✨ Nomes e causa salvos no seu portal!");
+        go("inicio");
+      });
+    }
+
+    const fCause = document.getElementById("fCause");
+    if (fCause) {
+      fCause.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!guardTap()) return;
+        const title = document.getElementById("cTitle").value.trim();
+        if (!title) return;
+        const cat = document.getElementById("cCat").value;
+        const desc = document.getElementById("cDesc").value.trim();
+        state.causes.unshift({ id: String(Date.now()), title, cat, desc, grace: false });
+        save();
+        toast("🌹 Causa colocada no Jardim de Santa Rita!");
+        render();
+      });
+    }
+
+    document.querySelectorAll("[data-toggle-cause]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (!guardTap()) return;
+        const id = btn.getAttribute("data-toggle-cause");
+        const item = state.causes.find(x => x.id === id);
+        if (item) {
+          item.grace = !item.grace;
+          save();
+          toast(item.grace ? "✨ Graça alcançada celebrada!" : "🌹 Causa de volta em oração.");
+          render();
+        }
+      });
+    });
+
+    document.querySelectorAll("[data-del-cause]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = btn.getAttribute("data-del-cause");
+        state.causes = state.causes.filter(x => x.id !== id);
+        save();
+        render();
+      });
+    });
+
+    const fDiary = document.getElementById("fDiary");
+    if (fDiary) {
+      fDiary.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!guardTap()) return;
+        const date = document.getElementById("dDate").value || "";
+        const text = document.getElementById("dText").value.trim();
+        if (!text) return;
+        state.diary.unshift({ id: String(Date.now()), date, text });
+        save();
+        toast("📖 Anotação salva no Diário de Rosas!");
+        render();
+      });
+    }
+
+    document.querySelectorAll("[data-del-diary]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = btn.getAttribute("data-del-diary");
+        state.diary = state.diary.filter(x => x.id !== id);
+        save();
+        render();
+      });
+    });
+  }
+
+  document.querySelectorAll("[data-route]").forEach(btn => {
+    btn.addEventListener("click", () => go(btn.getAttribute("data-route")));
+  });
+  window.addEventListener("hashchange", render);
+  render();
+})();
+</script>
+</body>
+</html>
